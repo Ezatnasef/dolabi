@@ -1,0 +1,30 @@
+{
+  "status": "category_proxy_only_not_human_relevance",
+  "query_count": 60,
+  "composition": {
+    "tops": 10,
+    "bottoms": 10,
+    "dresses": 10,
+    "outerwear": 10,
+    "shoes": 10,
+    "accessories": 10
+  },
+  "relevance_definition": "Same six-way dataset category; not a human visual-relevance judgment.",
+  "methods": {
+    "cosine": {
+      "precision_at_5": 0.9133333333333333,
+      "recall_at_5": 0.029273305165233212,
+      "mrr": 0.9436111111111111
+    },
+    "deduplicated_cosine": {
+      "precision_at_5": 0.9133333333333333,
+      "recall_at_5": 0.029273305165233212,
+      "mrr": 0.9436111111111111
+    },
+    "diversity_mmr": {
+      "precision_at_5": 0.88,
+      "recall_at_5": 0.02784903571286803,
+      "mrr": 0.9444444444444444
+    }
+  }
+}

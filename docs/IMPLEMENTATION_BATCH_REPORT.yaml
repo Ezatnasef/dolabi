@@ -1,0 +1,37 @@
+batch: laundry-recommendation-context
+status: IMPLEMENTED_NOT_RUNTIME_VERIFIED
+implemented_files:
+  - lib/shared/models/models.dart
+  - lib/core/services/laundry_lifecycle.dart
+  - lib/core/services/reminder_service.dart
+  - lib/core/services/outfit_recommender.dart
+  - lib/features/outfits/domain/recommendation_rules.dart
+  - lib/features/closet/presentation/item_detail_screen.dart
+  - lib/features/laundry/presentation/laundry_screen.dart
+  - lib/features/outfits/presentation/outfits_screen.dart
+  - lib/features/planner/presentation/planner_screen.dart
+  - supabase/migrations/20261129190000_laundry_lifecycle.sql
+tests:
+  flutter_analyze:
+    command: flutter analyze --no-pub
+    exit_code: 0
+    result: PASS
+  flutter_tests:
+    command: flutter test --no-pub
+    exit_code: 0
+    passed: 143
+    skipped: 1
+    result: PASS
+  python_worker_tests:
+    command: python -m pytest -q
+    exit_code: 0
+    passed: 27
+    result: PASS
+  apk_build:
+    command: flutter build apk --debug --no-pub
+    exit_code: 0
+    result: PASS
+runtime_gaps:
+  - Android notification delivery was not tested.
+  - Android laundry UI and restart persistence were not tested.
+  - Physical Android 13 launch was observed; full UI journey and notification delivery remain unverified.

@@ -1,0 +1,94 @@
+{
+  "status": "awaiting_human_judgments",
+  "judgment_scale": {
+    "Highly relevant": 3,
+    "Relevant": 2,
+    "Partially relevant": 1,
+    "Irrelevant": 0
+  },
+  "judgment_counts": {
+    "Highly relevant": 0,
+    "Relevant": 0,
+    "Partially relevant": 0,
+    "Irrelevant": 0
+  },
+  "image_to_image": {
+    "queries_in_template": 482,
+    "judged_items": 0,
+    "methods": {
+      "cosine": {
+        "complete_queries": 0,
+        "query_coverage": 0.0,
+        "precision_at_5": null,
+        "ndcg_at_5": null,
+        "mrr": null,
+        "recall_at_5": null,
+        "recall_queries_with_valid_ground_truth": 0,
+        "duplicate_retrieval_rate": null,
+        "category_mismatch_rate": null
+      },
+      "deduplicated_cosine": {
+        "complete_queries": 0,
+        "query_coverage": 0.0,
+        "precision_at_5": null,
+        "ndcg_at_5": null,
+        "mrr": null,
+        "recall_at_5": null,
+        "recall_queries_with_valid_ground_truth": 0,
+        "duplicate_retrieval_rate": null,
+        "category_mismatch_rate": null
+      },
+      "diversity_mmr": {
+        "complete_queries": 0,
+        "query_coverage": 0.0,
+        "precision_at_5": null,
+        "ndcg_at_5": null,
+        "mrr": null,
+        "recall_at_5": null,
+        "recall_queries_with_valid_ground_truth": 0,
+        "duplicate_retrieval_rate": null,
+        "category_mismatch_rate": null
+      }
+    }
+  },
+  "text_to_image": {
+    "queries_in_template": 7,
+    "judged_items": 0,
+    "methods": {
+      "cosine": {
+        "complete_queries": 0,
+        "query_coverage": 0.0,
+        "precision_at_5": null,
+        "ndcg_at_5": null,
+        "mrr": null,
+        "recall_at_5": null,
+        "recall_queries_with_valid_ground_truth": 0,
+        "duplicate_retrieval_rate": null,
+        "category_mismatch_rate": null
+      },
+      "deduplicated_cosine": {
+        "complete_queries": 0,
+        "query_coverage": 0.0,
+        "precision_at_5": null,
+        "ndcg_at_5": null,
+        "mrr": null,
+        "recall_at_5": null,
+        "recall_queries_with_valid_ground_truth": 0,
+        "duplicate_retrieval_rate": null,
+        "category_mismatch_rate": null
+      },
+      "diversity_mmr": {
+        "complete_queries": 0,
+        "query_coverage": 0.0,
+        "precision_at_5": null,
+        "ndcg_at_5": null,
+        "mrr": null,
+        "recall_at_5": null,
+        "recall_queries_with_valid_ground_truth": 0,
+        "duplicate_retrieval_rate": null,
+        "category_mismatch_rate": null
+      }
+    }
+  },
+  "recall_definition": "Recall@5 is reported only when a reviewer supplies relevant_total, the total known number of relevant gallery items for that query."
+}

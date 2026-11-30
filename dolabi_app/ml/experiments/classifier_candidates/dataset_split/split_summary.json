@@ -1,0 +1,14 @@
+{
+  "labels": [
+    "tops",
+    "bottoms",
+    "dresses",
+    "outerwear",
+    "shoes",
+    "accessories"
+  ],
+  "train_size": 2454,
+  "val_size": 614,
+  "test_size": 341,
+  "seed": 42
+}

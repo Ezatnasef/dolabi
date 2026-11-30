@@ -1,0 +1,29 @@
+abstract final class AppSpacing {
+  static const double xs = 4;
+  static const double sm = 8;
+  static const double md = 16;
+  static const double lg = 24;
+  static const double xl = 32;
+  static const double xxl = 40;
+  static const double page = 22;
+  static const double cardRadius = 22;
+  static const double pillRadius = 100;
+  static const double calendarEventDot = 5;
+  static const double calendarWeatherIcon = 10;
+  static const double navigationBarHeight = 76;
+  static const double navigationLabelFontSize = 11;
+  static const double bottomNavigationIndicator = 42;
+  static const double quickActionIcon = 46;
+  static const double dashboardHeroHeight = 188;
+  static const double itemPreviewHeight = 210;
+  static const double outfitPreviewHeight = 160;
+  static const double outfitSlotWidth = 100;
+  static const double outfitSlotImageHeight = 112;
+  static const double tryOnPortraitHeight = 350;
+  static const double welcomeBrandIcon = 60;
+  static const double welcomeLogoRadius = 20;
+  static const double welcomePhotoHeight = 156;
+  static const double onboardingPhotoSize = 230;
+  static const double emptyStatePhotoWidth = 176;
+  static const double emptyStatePhotoHeight = 128;
+}

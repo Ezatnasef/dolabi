@@ -1,0 +1,23 @@
+{
+  "status": "awaiting_human_judgments",
+  "metrics_calculated": false,
+  "validation": {
+    "reviewers_expected": [
+      "reviewer_1",
+      "reviewer_2"
+    ],
+    "completed_judgments": {
+      "reviewer_1": 0,
+      "reviewer_2": 0
+    },
+    "missing_judgments": {
+      "reviewer_1": 6073,
+      "reviewer_2": 6073
+    },
+    "invalid_judgments": 0,
+    "duplicate_judgments": 0
+  },
+  "image_to_image": null,
+  "text_to_image": null,
+  "reason": "No human-review labels have been collected."
+}

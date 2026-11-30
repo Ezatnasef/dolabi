@@ -1,0 +1,26 @@
+query,rank,image_id,label,cosine_similarity,ground_truth_available
+A black casual shirt,1,tops/t-shirt_5927c07b-c5cb-4167-9fda-9e6dd22fc872.jpg,tops,0.26268112659454346,False
+A black casual shirt,2,tops/longsleeve_0bd7a506-9042-4dfc-b061-0a8279c887bb.jpg,tops,0.25745323300361633,False
+A black casual shirt,3,tops/t-shirt_a8710391-6b9a-4a8e-a673-0209093197de.jpg,tops,0.2555786669254303,False
+A black casual shirt,4,tops/t-shirt_a1609752-8a13-463b-8298-85047e8bf951.jpg,tops,0.2527875602245331,False
+A black casual shirt,5,tops/shirt_69a2aafb-a8ef-4734-9b78-ed7289171319.jpg,tops,0.25200530886650085,False
+Blue denim jeans,1,bottoms/pants_aba9306d-e0dc-4717-915c-345ad637c4db.jpg,bottoms,0.27515631914138794,False
+Blue denim jeans,2,bottoms/pants_6b184036-28e9-43fb-93b7-1282efa405c8.jpg,bottoms,0.26903480291366577,False
+Blue denim jeans,3,bottoms/pants_6f2e047c-673a-4d8a-ba75-f3ba4b23f22a.jpg,bottoms,0.2679930627346039,False
+Blue denim jeans,4,bottoms/pants_83a8cf9d-2453-4450-99a4-c402f0072d5f.jpg,bottoms,0.2674635052680969,False
+Blue denim jeans,5,bottoms/pants_8ec70fdb-7ae0-400d-bfc6-ef2ce57f05fa.jpg,bottoms,0.26369228959083557,False
+A formal black dress,1,dresses/dress_b59e4d4a-a283-4868-8a81-2f24d8b9c8d8.jpg,dresses,0.26717132329940796,False
+A formal black dress,2,dresses/dress_82878359-5004-44b9-8a93-6234169793a4.jpg,dresses,0.26201868057250977,False
+A formal black dress,3,dresses/dress_e6a8b33f-279c-4072-8dba-229d94205e55.jpg,dresses,0.25380513072013855,False
+A formal black dress,4,dresses/dress_dd0ff00d-5ce3-4150-b4ee-05da2c0a6555.jpg,dresses,0.24911168217658997,False
+A formal black dress,5,dresses/dress_bca1dfda-e2a6-470d-b7ae-b9d3dac2208c.jpg,dresses,0.23955173790454865,False
+White sneakers,1,shoes/shoes_d68db0de-f19c-409f-a1d2-11beba864afb.jpg,shoes,0.28304171562194824,False
+White sneakers,2,shoes/shoes_e3f2266a-49db-412e-99ab-a57cb0b226e7.jpg,shoes,0.2669927775859833,False
+White sneakers,3,shoes/shoes_1ece3817-f6ca-46a2-b514-f2d3de572399.jpg,shoes,0.2659078538417816,False
+White sneakers,4,shoes/shoes_d09be031-92c0-4b14-bb7d-6d4926d3f6e2.jpg,shoes,0.262870192527771,False
+White sneakers,5,shoes/shoes_87a3d476-07dc-4ff7-af59-ec1240f95b62.jpg,shoes,0.2497447431087494,False
+Brown leather jacket,1,outerwear/outwear_3b67cb0e-eb7c-4f4e-a67a-804ae460932d.jpg,outerwear,0.2433779239654541,False
+Brown leather jacket,2,outerwear/outwear_f13cd156-4221-41da-b606-21445ca4c246.jpg,outerwear,0.2264639437198639,False
+Brown leather jacket,3,outerwear/outwear_aa0d4e07-d760-4706-8e27-5d95de2aecb5.jpg,outerwear,0.21374312043190002,False
+Brown leather jacket,4,tops/longsleeve_9e803923-d851-47e6-8376-6e557abb6dcd.jpg,tops,0.1982717216014862,False
+Brown leather jacket,5,outerwear/outwear_5c4bae39-ff5e-4d76-a2b1-9386906a565b.jpg,outerwear,0.19623114168643951,False

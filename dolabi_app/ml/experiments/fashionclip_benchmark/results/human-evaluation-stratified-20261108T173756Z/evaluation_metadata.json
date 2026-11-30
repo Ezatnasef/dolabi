@@ -1,0 +1,35 @@
+{
+  "status": "awaiting_human_judgments",
+  "evaluation_id": "human-evaluation-stratified-20261108T173756Z",
+  "created_utc": "2026-11-08T17:37:57.560904+00:00",
+  "benchmark_run_id": "retrieval-quality-20261107T013800Z",
+  "source_benchmark_run": "F:\\Projects\\Dolabi\\dolabi_app\\ml\\experiments\\fashionclip_benchmark\\results\\run_after_smoke_20261107_003813",
+  "model_id": "Marqo/marqo-fashionCLIP",
+  "model_revision": "44f4c655124ed71e90cbf528d82f508d69d8a81b",
+  "sampling_seed": 42,
+  "sampling_method": "random sample without replacement, separately within each category",
+  "sample_composition": {
+    "tops": 10,
+    "bottoms": 10,
+    "dresses": 10,
+    "outerwear": 10,
+    "shoes": 10,
+    "accessories": 10
+  },
+  "query_count": 60,
+  "retrieval_methods": [
+    "cosine",
+    "deduplicated_cosine",
+    "diversity_mmr"
+  ],
+  "top_k_per_method": 5,
+  "judgments_per_reviewer": 368,
+  "judgments_total": 736,
+  "unique_results_per_query_averaged": 6.133333333333334,
+  "review_payload_sha256": "af570e1b13fc9f0f0b2d4ab83944cbcf5604dd0970128ce58d22bc409501965c",
+  "model_weights_downloaded": false,
+  "image_embeddings_recomputed": false,
+  "external_requests_made": false,
+  "scoring_status": "awaiting_both_independent_reviews",
+  "recall_at_5": "unavailable_without_complete_full_gallery_relevance_set"
+}

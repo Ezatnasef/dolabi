@@ -1,0 +1,7 @@
+{
+  "status": "awaiting_ai_reviews",
+  "metrics_calculated": false,
+  "reason": "AI reviewers have not been run.",
+  "image_to_image": null,
+  "text_to_image": null
+}

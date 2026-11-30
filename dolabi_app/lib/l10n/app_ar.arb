@@ -1,0 +1,398 @@
+{
+  "@@locale": "ar",
+  "appTitle": "دولابي",
+  "welcomeTagline": "أسلوبك، كما تحب.",
+  "welcomeSignIn": "لديك حساب بالفعل؟ سجّل الدخول",
+  "home": "الرئيسية",
+  "closet": "الخزانة",
+  "outfits": "الإطلالات",
+  "planner": "المخطط",
+  "profile": "حسابي",
+  "welcome": "أهلًا بك في عالمك الأنيق",
+  "welcomeSubtitle": "إطلالة تشبهك، كل يوم.",
+  "goodMorning": "صباح الخير",
+  "goodAfternoon": "مساء الخير",
+  "goodEvening": "مساء الخير",
+  "todaysEdit": "اختيارات اليوم",
+  "weatherFallback": "يوم جميل لاختيار إطلالتك",
+  "weatherNote": "توقعات الطقس تجريبية ومحلية",
+  "outfitOfDay": "إطلالة اليوم",
+  "discoverLook": "اكتشف إطلالتك",
+  "quickActions": "اختصارات",
+  "addItem": "أضف قطعة",
+  "planOutfit": "خطط لإطلالة",
+  "tryOn": "جرّبها",
+  "recentlyAdded": "أضيفت مؤخرًا",
+  "seeAll": "عرض الكل",
+  "wardrobeHealth": "حالة خزانتك",
+  "unwornInsight": "بعض القطع تنتظر فرصة جديدة.",
+  "pieces": "قطع",
+  "searchWardrobe": "ابحث في خزانتك",
+  "all": "الكل",
+  "favorites": "المفضلة",
+  "laundry": "الغسيل",
+  "noItems": "خزانتك تبدأ من هنا",
+  "noItemsSubtitle": "أضف قطعك المفضلة لتبدأ خزانة دولابي بالتألق.",
+  "clearFilters": "مسح عوامل التصفية",
+  "save": "حفظ",
+  "cancel": "إلغاء",
+  "delete": "حذف",
+  "edit": "تعديل",
+  "name": "الاسم",
+  "city": "المدينة",
+  "gender": "الجنس",
+  "stylePreferences": "أسلوبك",
+  "casual": "كاجوال",
+  "university": "جامعة",
+  "smart": "أنيق",
+  "sporty": "رياضي",
+  "modest": "محتشم",
+  "streetwear": "ستريت وير",
+  "category": "الفئة",
+  "color": "اللون",
+  "colorHue": "درجة اللون",
+  "colorSaturation": "التشبع",
+  "colorBrightness": "السطوع",
+  "colorIvory": "عاجي",
+  "colorBlack": "أسود",
+  "colorSage": "أخضر مريمي",
+  "colorBlue": "أزرق",
+  "colorRose": "وردي",
+  "colorCamel": "جملي",
+  "colorLilac": "ليلكي",
+  "colorWhite": "أبيض",
+  "colorSand": "رملي",
+  "colorInk": "داكن",
+  "colorDenim": "دنيم",
+  "colorChestnut": "كستنائي",
+  "colorOlive": "زيتوني",
+  "season": "الموسم",
+  "material": "الخامة",
+  "materialLinen": "كتان",
+  "materialCotton": "قطن",
+  "materialLinenBlend": "مزيج كتان",
+  "materialDenim": "دنيم",
+  "materialCottonKnit": "تريكو قطني",
+  "materialCanvas": "قماش كانفاس",
+  "materialLeather": "جلد",
+  "materialVeganLeather": "جلد نباتي",
+  "materialViscose": "فيسكوز",
+  "brand": "الماركة",
+  "notes": "ملاحظات",
+  "spring": "الربيع",
+  "summer": "الصيف",
+  "autumn": "الخريف",
+  "winter": "الشتاء",
+  "tops": "قمصان",
+  "bottoms": "بناطيل",
+  "dresses": "فساتين",
+  "outerwear": "ملابس خارجية",
+  "shoes": "أحذية",
+  "bags": "حقائب",
+  "accessories": "إكسسوارات",
+  "suggestedLooks": "إطلالات اليوم",
+  "savedLooks": "الإطلالات المحفوظة",
+  "occasion": "المناسبة",
+  "work": "العمل",
+  "business": "بيزنس",
+  "formal": "رسمي",
+  "wedding": "زفاف",
+  "sport": "رياضة",
+  "party": "حفلة",
+  "date": "موعد",
+  "travel": "سفر",
+  "prayer": "صلاة",
+  "dinner": "عشاء",
+  "familyGathering": "لقاء عائلي",
+  "interview": "مقابلة عمل",
+  "graduation": "تخرج",
+  "wearToday": "ارتدِ اليوم",
+  "buildLook": "نسّق إطلالة",
+  "demoSoftSunday": "أحد هادئ",
+  "demoCityPolished": "أناقة المدينة",
+  "outfitBuilderReason": "تنسيقك الخاص",
+  "@suggestedLookNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "noSavedLooks": "لا توجد إطلالات محفوظة بعد",
+  "plannerTitle": "إطلالاتك في موعدها",
+  "tapDate": "اختر يومًا لتخطط لإطلالتك",
+  "noPlan": "لا توجد إطلالة مخططة لهذا اليوم",
+  "tryOnTitle": "شاهدها عليك",
+  "privacyNote": "تبقى صورك على هذا الجهاز ما لم تختر مشاركتها. تُحفظ نتائج التجربة محليًا، وتتم المعالجة عبر Kaggle خارج دولابي.",
+  "classifierUnavailable": "حُفظت الصورة على جهازك. الإضافة التلقائية للوسوم غير متاحة بعد؛ راجع التفاصيل وأدخلها بنفسك.",
+  "classifierLowConfidence": "التصنيف غير واثق من هذه القطعة. راجع الوسوم المقترحة وصححها قبل الحفظ.",
+  "classifierTagsApplied": "أُضيفت اقتراحات الوسوم. راجعها قبل الحفظ.",
+  "addPersonPhoto": "أضف صورتك",
+  "generatePreview": "أنشئ المعاينة",
+  "previewReady": "معاينتك جاهزة",
+  "profileTitle": "ملف أسلوبك",
+  "settings": "الإعدادات",
+  "theme": "المظهر",
+  "system": "النظام",
+  "light": "فاتح",
+  "dark": "داكن",
+  "language": "اللغة",
+  "english": "English",
+  "arabic": "العربية",
+  "temperatureUnit": "درجة الحرارة",
+  "notifications": "الإشعارات",
+  "celsius": "مئوية",
+  "fahrenheit": "فهرنهايت",
+  "statsTitle": "خزانتك في لمحة",
+  "laundryTitle": "جدّد قطعك المفضلة",
+  "markClean": "وضع الكل نظيفًا",
+  "emptyLaundry": "كل القطع نظيفة",
+  "about": "عن دولابي",
+  "exportBackup": "تصدير نسخة احتياطية",
+  "importBackup": "استيراد نسخة احتياطية",
+  "clearData": "مسح كل البيانات",
+  "onboardingNext": "التالي",
+  "skip": "تخطي",
+  "getStarted": "ابدأ الآن",
+  "digitizeTitle": "خزانة تعرف ذوقك",
+  "digitizeDescription": "اجمع قطعك في مكان واحد، قطعة تلو الأخرى.",
+  "outfitsTitle": "إطلالات بلا حيرة",
+  "outfitsDescription": "اكتشف ما يناسب يومك وطقسك وأسلوبك.",
+  "virtualTitle": "تخيّل الإطلالة عليك",
+  "virtualDescription": "تبقى صورتك على جهازك. تجربة الملابس الافتراضية قريبًا.",
+  "analyzing": "جارٍ التعرف على التفاصيل…",
+  "tryAgain": "حاول مرة أخرى",
+  "errorGeneric": "حدث خطأ. حاول مرة أخرى.",
+  "noPersonPhoto": "أضف صورتك في الملف الشخصي لتجربة الإطلالة.",
+  "itemsInLaundry": "قطع في الغسيل",
+  "totalItems": "إجمالي القطع",
+  "wornMost": "الأكثر ارتداءً",
+  "costPerWear": "التكلفة لكل ارتداء",
+  "rainy": "ممطر",
+  "sunny": "مشمس",
+  "cloudy": "غائم",
+  "breezy": "نسيم",
+  "foggy": "ضبابي",
+  "drizzle": "رذاذ",
+  "snowy": "مثلج",
+  "thunderstorm": "عاصفة رعدية",
+  "weatherAttribution": "بيانات الطقس من Open-Meteo.com",
+  "nameHint": "بماذا نناديك؟",
+  "cityHint": "مثال: القاهرة",
+  "genderWoman": "امرأة",
+  "genderMan": "رجل",
+  "genderOther": "أفضل عدم التحديد",
+  "newItem": "قطعة جديدة",
+  "pickImage": "اختر صورة",
+  "categoryRequired": "اختر الفئة",
+  "emptySlot": "اختر قطعة",
+  "outfitName": "اسم الإطلالة",
+  "saveLook": "حفظ الإطلالة",
+  "appearance": "المظهر",
+  "remove": "إزالة",
+  "noForecast": "بيانات الطقس توضيحية",
+  "permissionTitle": "نحتاج إذنك",
+  "permissionCamera": "اسمح باستخدام الكاميرا لتصوير قطع خزانتك.",
+  "permissionPhotos": "اسمح بالوصول للصور لاختيار صورة من جهازك.",
+  "permissionLocation": "أدخل اسم المدينة أو اسمح بالموقع أثناء استخدام دولابي.",
+  "onboardingProfile": "اجعلها على ذوقك",
+  "completeProfile": "أنشئ خزانتي",
+  "categoryBreakdown": "القطع حسب الفئة",
+  "outfitReasonWarm": "إطلالة خفيفة ومريحة للأجواء الدافئة",
+  "outfitReasonCool": "إطلالة متعددة الطبقات ليوم بارد",
+  "outfitReasonRain": "إطلالة عملية تناسب الأجواء الممطرة",
+  "outfitReasonMild": "إطلالة أنيقة وبسيطة لهذا اليوم",
+  "suggestedLookNumber": "إطلالة {number}",
+  "profileSaved": "تم حفظ الملف الشخصي",
+  "profileDescription": "تساعدنا تفضيلاتك في تنسيق اقتراحات تناسبك.",
+  "search": "بحث",
+  "gridView": "عرض شبكي",
+  "listView": "عرض قائمة",
+  "sortNewest": "الأحدث",
+  "sortMostWorn": "الأكثر ارتداءً",
+  "sortLeastWorn": "الأقل ارتداءً",
+  "filterCategory": "الفئة",
+  "filterColor": "اللون",
+  "filterSeason": "الموسم",
+  "filterStyle": "الأسلوب",
+  "onLaundry": "في الغسيل",
+  "markLaundry": "أضف إلى الغسيل",
+  "markItemClean": "تأكيد أن القطعة نظيفة",
+  "laundryStartedAt": "بدأ الغسيل",
+  "expectedAvailableAt": "متوقع جاهزة في",
+  "laundryReadyNow": "انتهت مدة الغسيل المتوقعة",
+  "laundryUnavailableMessage": "لا يمكن استخدام هذه القطعة حاليًا لأنها في الغسيل. ستحتاج إلى تأكيد جاهزيتها قبل استخدامها.",
+  "@laundryNotificationBody": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "laundryNotificationTitle": "دولابي - الغسيل",
+  "laundryNotificationBody": "قطعة {name} متوقع تكون جاهزة للاستخدام الآن. تأكد من اكتمال الغسيل والتجفيف.",
+  "location": "المكان",
+  "environment": "البيئة",
+  "indoor": "داخلي",
+  "outdoor": "خارجي",
+  "both": "كلاهما",
+  "locationUniversityCampus": "حرم الجامعة",
+  "locationOffice": "المكتب",
+  "locationRestaurant": "مطعم",
+  "locationCafe": "مقهى",
+  "locationShoppingMall": "مركز تسوق",
+  "locationWeddingHall": "قاعة أفراح",
+  "locationBeach": "شاطئ",
+  "locationGym": "نادي رياضي",
+  "locationHome": "المنزل",
+  "locationOutdoorEvent": "فعالية خارجية",
+  "locationTravelDestination": "وجهة سفر",
+  "locationConferenceVenue": "مركز مؤتمرات",
+  "locationSchool": "مدرسة",
+  "locationHospital": "مستشفى أو عيادة",
+  "markFavorite": "أضف للمفضلة",
+  "unmarkFavorite": "أزل من المفضلة",
+  "saveSuccess": "تم الحفظ في خزانتك",
+  "feedbackLike": "أعجبني",
+  "feedbackDislike": "ليس مناسبًا لي",
+  "feedbackRate": "قيّم هذا اللوك",
+  "feedbackThanks": "شكرًا — تم تحديث تفضيلاتك",
+  "feedbackRating": "تقييمك",
+  "deleteConfirm": "هل تريد حذف هذه القطعة من خزانتك؟",
+  "notWornYet": "لم تُرتدَ بعد",
+  "wornCount": "{count, plural, =0{لم تُرتدَ بعد} =1{ارتُديت مرة} other{ارتُديت {count} مرات}}",
+  "forecast": "توقعات خمسة أيام",
+  "statsInsight": "أفضل خزانة هي التي تحب ارتداء قطعها.",
+  "days": "أيام",
+  "tryOnGenerated": "معاينة تجربة الملابس الافتراضية",
+  "tryOnPrivacyNotice": "لا ينفذ دولابي الاستدلال ولا يرفع الصور. إذا اخترت مشاركة صورتك وصورة القطعة مع Kaggle فستغادران هذا الجهاز وستتم معالجتهما لدى جهة خارجية. استخدم مجموعة بيانات خاصة في Kaggle واحذفها ومخرجات الدفتر بنفسك؛ لا يستطيع دولابي حذف النسخ البعيدة.",
+  "tryOnModelLimit": "مسار CatVTON المحدد مخصص للملابس العلوية فقط. لا يدعم البناطيل أو الفساتين، ولم يتم التحقق بعد من نتائج تمثيلية لصور الرجال والنساء.",
+  "tryOnSelectTop": "اختر قطعة علوية واحدة من خزانتك.",
+  "tryOnCreateJob": "تجهيز تجربة Kaggle المجانية",
+  "tryOnConsentTitle": "تجهيز الصور لـ Kaggle؟",
+  "tryOnConsentMessage": "سيتحقق دولابي من الصور ويتيح لك تحديد منطقة الملابس محليًا، ثم يضع الملفات في ZIP واحد عبر قائمة المشاركة. لن يُرفع شيء تلقائيًا. احفظه محليًا، ولا ترفعه إلا إلى مجموعة Kaggle خاصة بك إذا اخترت تشغيل الاستدلال؛ عندها ستعالج Kaggle الصور خارج دولابي.",
+  "tryOnWaitingInference": "بانتظار تشغيلك للاستدلال في Kaggle. لا يعالج دولابي هذه الصور.",
+  "tryOnNotebookGuidance": "مسار يدوي مجاني",
+  "tryOnStepOne": "أنشئ ملف ZIP واحدًا واحفظه أو شاركه. فك ضغطه على جهازك لتختار catvton_kaggle.ipynb منفصلًا؛ يحتوي ZIP على person.png وgarment.png وmanual_mask.png والتعليمات.",
+  "tryOnStepTwo": "سجّل الدخول إلى Kaggle، واستورد catvton_kaggle.ipynb، وأضف ZIP كمدخل لمجموعة بيانات خاصة، واختر Tesla T4 مجانية. قد تحتاج إلى تفعيل الإنترنت في الدفتر لتنزيل النماذج المحددة.",
+  "tryOnStepThree": "شغّل خلايا الدفتر بالترتيب. افحص القناع الأبيض والأسود قبل الاستدلال: الأبيض يستبدل الملابس والأسود يحافظ على الصورة. يدعم CatVTON الملابس العلوية فقط.",
+  "tryOnStepFour": "نزّل catvton_result.png، ثم ارجع إلى دولابي واستورده من الصور أو الملفات وراجعه، وبعدها اختر حفظه أو تجاهله.",
+  "tryOnShareInputs": "إنشاء حزمة Kaggle (ZIP)",
+  "tryOnShareCancelled": "تم إلغاء المشاركة. لم يتم إرسال أي صور.",
+  "tryOnOpenKaggle": "فتح Kaggle",
+  "tryOnMaskTitle": "حدّد منطقة الملابس",
+  "tryOnMaskInstructions": "لوّن منطقة الملابس فقط التي تريد من CatVTON استبدالها. الأحمر يوضح المنطقة المحددة؛ استخدم المسح للتصحيح، ثم اعرض القناع الأبيض والأسود وافحصه قبل المتابعة.",
+  "tryOnMaskBrush": "تلوين",
+  "tryOnMaskErase": "مسح",
+  "tryOnMaskClear": "مسح القناع",
+  "tryOnMaskShowOnly": "عرض القناع الأبيض والأسود",
+  "tryOnMaskContinue": "استخدام هذا القناع",
+  "tryOnImportGallery": "استيراد النتيجة من الصور",
+  "tryOnImportFile": "استيراد النتيجة من الملفات",
+  "tryOnImportConsentTitle": "أكد مصدر النتيجة",
+  "tryOnImportConsentMessage": "تابع فقط إذا كانت هذه صورة حقيقية ناتجة عن دفتر CatVTON المحدد في Kaggle، وليست صورة تجريبية أو نموذجية أو عنصرًا وهميًا معدلًا. يتحقق دولابي من صلاحية الصورة لكنه لا يستطيع التأكد من النموذج الذي أنشأها.",
+  "tryOnPreviewImported": "صورة استوردها المستخدم — لم يتحقق دولابي من مصدر النموذج",
+  "tryOnSaveResult": "حفظ النتيجة على هذا الجهاز",
+  "tryOnDiscardResult": "تجاهل الصورة المستوردة",
+  "tryOnDeleteResult": "حذف النتيجة المحفوظة",
+  "tryOnResultSaved": "حُفظت النتيجة بشكل خاص على هذا الجهاز للحساب الحالي.",
+  "tryOnResultDeleted": "حُذفت النتيجة وصورتها المحلية.",
+  "tryOnNoSavedResults": "لا توجد نتائج تجربة محفوظة لهذا الحساب على هذا الجهاز.",
+  "tryOnGarmentPhotoRequired": "أضف صورة لهذه القطعة في خزانتك قبل استخدامها في تجربة الملابس.",
+  "tryOnInputNotSupported": "اختر صورة PNG أو JPEG أو WebP صالحة وأصغر من 20 ميجابايت ولا تتجاوز 40 مليون بكسل.",
+  "tryOnPersonPhotoPreview": "معاينة صورة الشخص",
+  "tryOnSelectedGarmentPreview": "معاينة القطعة المختارة",
+  "tryOnJobFailed": "تعذر التحقق من الصورة أو استيرادها. لم يتم حفظ أي نتيجة.",
+  "tryOnDeleteConfirm": "هل تريد حذف هذه النتيجة وصورتها المحلية؟",
+  "tryOnLocalOnly": "تبقى النتائج المحفوظة على هذا الجهاز وتُفصل حسب الحساب. نتائج وضع الزائر غير مرتبطة بحساب مسجل.",
+  "tryOnKaggleUrlUnavailable": "لا توجد نسخة مستضافة من الدفتر الجاهز. شارك ملف الدفتر من دولابي، ثم افتح Kaggle وارفعه بنفسك.",
+  "camera": "الكاميرا",
+  "gallery": "المعرض",
+  "itemSaved": "تم حفظ القطعة في خزانتك",
+  "demoLinenShirt": "قميص كتان",
+  "demoEverydayTee": "تيشيرت يومي",
+  "demoRelaxedBlazer": "بليزر مريح",
+  "demoWideLegTrousers": "بنطال واسع الساقين",
+  "demoStraightJeans": "جينز مستقيم",
+  "demoSoftKnitDress": "فستان تريكو ناعم",
+  "demoClassicSneakers": "حذاء رياضي كلاسيكي",
+  "demoLeatherLoafers": "حذاء لوفر جلدي",
+  "demoCrossbodyBag": "حقيبة كروس",
+  "demoLightTrench": "معطف ترنش خفيف",
+  "demoEverydayScarf": "وشاح يومي",
+  "demoStripedShirt": "قميص مخطط",
+  "viewCloset": "عرض الخزانة",
+  "outfitPreview": "معاينة الإطلالة",
+  "onboardingIntro": "أسلوبك، في مكان واحد",
+  "purchasePrice": "سعر الشراء",
+  "useLocation": "استخدم موقعي",
+  "share": "مشاركة",
+  "moveCategory": "نقل إلى فئة",
+  "leastWorn": "الأقل ارتداءً"
+  ,"notificationRationale": "اسمح بالإشعارات لتلقي تذكير مساء اليوم السابق لإطلالتك المخططة."
+  ,"reminderNotSet": "تم حفظ الإطلالة، لكن لم يتم ضبط تذكير."
+  ,"back": "رجوع"
+  ,"authWelcomeTitle": "أهلًا بعودتك"
+  ,"authCreateWelcomeTitle": "أنشئ حسابك في دولابي"
+  ,"authCreateWelcomeSubtitle": "أنشئ حسابك وابدأ بتنظيم خزانتك."
+  ,"authWelcomeSubtitle": "سجّل الدخول إلى حسابك للمتابعة."
+  ,"authCreateAccount": "إنشاء حساب"
+  ,"authSignIn": "تسجيل الدخول"
+  ,"authEmail": "البريد الإلكتروني"
+  ,"authPassword": "كلمة المرور"
+  ,"authName": "الاسم"
+  ,"authHaveAccount": "لديك حساب؟ سجّل الدخول"
+  ,"authNeedAccount": "جديد في دولابي؟ أنشئ حسابًا"
+  ,"authForgotPassword": "نسيت كلمة المرور؟"
+  ,"authEnterEmailForReset": "أدخل بريدك الإلكتروني أولًا."
+  ,"authResetEmailSent": "تم إرسال رسالة إعادة تعيين كلمة المرور."
+  ,"authEnterName": "أدخل اسمك."
+  ,"authEnterEmail": "أدخل بريدك الإلكتروني."
+  ,"authInvalidEmail": "أدخل بريدًا إلكترونيًا صحيحًا."
+  ,"authEnterPassword": "أدخل كلمة المرور."
+  ,"authWeakPassword": "استخدم كلمة مرور من 6 أحرف على الأقل."
+  ,"authEmailAlreadyInUse": "يوجد حساب مسجل بهذا البريد الإلكتروني."
+  ,"authInvalidCredentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة."
+  ,"authTooManyRequests": "محاولات كثيرة. انتظر قليلًا ثم حاول مجددًا."
+  ,"authNetworkError": "تحقق من اتصال الإنترنت وحاول مجددًا."
+  ,"authUnknownError": "تعذر تسجيل الدخول. حاول مجددًا."
+  ,"authRateLimited": "تم تقييد المحاولات مؤقتًا. انتظر دقائق قليلة ثم حاول مرة واحدة."
+  ,"authServiceUnavailable": "تسجيل البريد الإلكتروني غير متصل بعد. يمكنك المتابعة على هذا الجهاز."
+  ,"authContinueLocal": "المتابعة بدون حساب"
+  ,"authCheckEmail": "تحقق من بريدك لتأكيد الحساب، ثم سجّل الدخول."
+  ,"authEmailNotConfirmed": "أكد بريدك من الرسالة التي أرسلناها، ثم سجّل الدخول."
+  ,"authLocalDataNotice": "تبقى بيانات خزانتك على هذا الجهاز ولا تتم مزامنتها مع حسابك أو أجهزة أخرى."
+  ,"authLocalAccountDataNotice": "لكل حساب خزانة منفصلة على هذا الجهاز. عند تسجيل الخروج، تبقى بيانات هذا الحساب محفوظة عليه."
+  ,"authShowPassword": "إظهار كلمة المرور"
+  ,"authHidePassword": "إخفاء كلمة المرور"
+  ,"accountSignedIn": "الحساب المسجل"
+  ,"accountSignOut": "تسجيل الخروج"
+  ,"authSignOutConfirm": "هل تريد تسجيل الخروج؟ ستبقى بيانات هذا الحساب على الجهاز، وستظهر عند تسجيل الدخول إليه مجددًا."
+  ,"accountDelete": "حذف الحساب"
+  ,"accountDeleteTitle": "حذف الحساب نهائيًا؟"
+  ,"accountDeleteWarning": "سيؤدي هذا إلى حذف حسابك وخزانتك وأزيائك وخططك وصورك وبيانات الحساب من هذا الجهاز نهائيًا. لا يمكن التراجع عن ذلك."
+  ,"accountDeletePasswordTitle": "أكد كلمة المرور"
+  ,"accountDeleteInProgress": "جارٍ حذف الحساب..."
+  ,"accountDeleteSuccess": "تم حذف حسابك وبياناته."
+  ,"accountDeleteFailed": "تعذر إكمال حذف الحساب. قد يظل حسابك نشطًا. حاول مجددًا."
+  ,"accountDeletePartialFailure": "حُذف حسابك، لكن تعذر حذف بعض الملفات أو التذكيرات المحلية من هذا الجهاز. تواصل مع الدعم."
+  ,"tryOnChooseTemporaryPhoto": "اختر صورة مؤقتة"
+  ,"tryOnRemoteSubmit": "جرّب الملابس عبر وحدة معالجة دولابي"
+  ,"tryOnRemoteConsentTitle": "هل توافق على معالجة الصورة عبر دولابي؟"
+  ,"tryOnRemoteConsentMessage": "سيتم رفع صورتك المؤقتة وصورة القطعة المختارة إلى خادم دولابي الخاص ومعالجتهما لدى مزود وحدة معالجة الرسومات المحدد. تُحذف صورة الشخص بعد المعالجة، وتنتهي صلاحية النتيجة غير المحفوظة بعد 30 يومًا. تابع فقط إذا وافقت."
+  ,"tryOnRemoteUploading": "جارٍ رفع الصورة المؤقتة بشكل آمن…"
+  ,"tryOnRemoteQueued": "أُضيفت تجربة الملابس إلى قائمة الانتظار."
+  ,"tryOnRemoteProcessing": "يعالج CatVTON تجربة الملابس الآن."
+  ,"tryOnRemoteCompleted": "أصبحت نتيجة CatVTON جاهزة."
+  ,"tryOnRemoteFailed": "تعذرت إكمال التجربة. يمكنك المحاولة مجددًا أو استخدام مسار Kaggle اليدوي."
+  ,"tryOnRemoteCancelled": "تم إلغاء تجربة الملابس."
+  ,"tryOnRemoteExpired": "انتهت صلاحية هذه التجربة."
+  ,"tryOnRemoteRetry": "إعادة المحاولة"
+  ,"tryOnRemoteDelete": "حذف التجربة من الخادم"
+  ,"tryOnRemoteResume": "فتح التجربة"
+  ,"tryOnRemoteSave": "حفظ النتيجة على هذا الجهاز"
+  ,"tryOnRemoteSyncRequired": "زامن هذه القطعة مع حسابك قبل استخدام تجربة دولابي."
+  ,"tryOnRemoteUnavailable": "تجربة دولابي غير متاحة حاليًا. يمكنك استخدام مسار Kaggle اليدوي."
+  ,"tryOnRemoteNetworkError": "انقطع الاتصال أثناء التجربة. يمكنك متابعة طلبك بأمان."
+  ,"tryOnRemoteAccountChanged": "تغير الحساب؛ تمت إزالة بيانات تجربة الحساب السابق من الشاشة."
+  ,"tryOnRemoteNeedTemporaryPhoto": "اختر صورة مؤقتة للمعالجة عبر الخادم. لن يتم تغيير صورة ملفك الشخصي."
+  ,"tryOnRemoteSaveSyncFailed": "حُفظت النتيجة على هذا الجهاز، لكن تعذر تحديث مدة الاحتفاظ على الخادم. قد تنتهي صلاحية النسخة البعيدة."
+}

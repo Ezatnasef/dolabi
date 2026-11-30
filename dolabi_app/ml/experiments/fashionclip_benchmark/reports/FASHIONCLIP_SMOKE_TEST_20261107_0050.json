@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "created_utc": "2026-11-06T22:35:29.053846+00:00",
+  "model": {
+    "id": "Marqo/marqo-fashionCLIP",
+    "revision": "44f4c655124ed71e90cbf528d82f508d69d8a81b",
+    "snapshot_dir": "F:\\Projects\\Dolabi\\dolabi_app\\ml\\experiments\\fashionclip_benchmark\\.cache\\huggingface\\hub\\models--Marqo--marqo-fashionCLIP\\snapshots\\44f4c655124ed71e90cbf528d82f508d69d8a81b",
+    "required_files": [
+      "model.safetensors",
+      "config.json",
+      "marqo_fashionCLIP.py",
+      "preprocessor_config.json",
+      "tokenizer_config.json",
+      "tokenizer.json",
+      "vocab.json",
+      "merges.txt",
+      "special_tokens_map.json"
+    ],
+    "missing_files": [],
+    "loaded": true,
+    "checkpoint_bytes": 598518820,
+    "checkpoint_sha256": "9491b78dc04d0d18828075a2654c74f3c9134151f6d85ee8e8a0b022f24cc598",
+    "weights_downloaded_this_run": false,
+    "local_files_only": true,
+    "offline_mode": true,
+    "model_id": "Marqo/marqo-fashionCLIP",
+    "device": "cpu",
+    "load_seconds": 13.588520499999504,
+    "pinned_snapshot_bytes": 602134276,
+    "custom_code_enabled": true,
+    "config_class": "MarqoFashionCLIPConfig",
+    "model_class": "MarqoFashionCLIP",
+    "open_clip_architecture": "ViT-B-16",
+    "original_open_clip_model_name": "hf-hub:Marqo/marqo-fashionCLIP",
+    "model_config_type": "clip",
+    "remote_code_note": "The pinned snapshot's custom configuration/model classes were loaded with local_files_only=True. The source was reviewed."
+  },
+  "environment": {
+    "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.2.6"
+  },
+  "result": {
+    "text": "A black casual shirt",
+    "image_embedding_shape": [
+      1,
+      512
+    ],
+    "text_embedding_shape": [
+      1,
+      512
+    ],
+    "image_finite": true,
+    "text_finite": true,
+    "cosine_valid": true,
+    "image_path": "F:\\Projects\\Dolabi\\dolabi_app\\ml\\experiments\\classifier_candidates\\dataset_split\\train\\tops\\longsleeve_00588f87-cda1-46d7-93be-71f0fa889895.jpg",
+    "image_l2_norm": 1.0,
+    "text_l2_norm": 1.0,
+    "image_inference_ms": 3150.7105999990017,
+    "text_inference_ms": 698.3307999998942,
+    "cosine_similarity": 0.16097596287727356
+  },
+  "warnings": [],
+  "failure": null
+}

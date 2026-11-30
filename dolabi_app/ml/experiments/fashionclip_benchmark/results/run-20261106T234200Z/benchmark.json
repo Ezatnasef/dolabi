@@ -1,0 +1,135 @@
+{
+  "run_id": "run-20261106T234200Z",
+  "created_utc": "2026-11-06T22:02:06.497285+00:00",
+  "dataset": {
+    "root": "F:\\Projects\\Dolabi\\dolabi_app\\ml\\experiments\\classifier_candidates\\dataset_split\\train",
+    "source_url": "https://github.com/alexeygrigorev/clothing-dataset-small",
+    "license_file": "F:\\Projects\\Dolabi\\dolabi_app\\ml\\source\\clothing-dataset-small\\LICENSE",
+    "license": "CC0 1.0 Universal, as documented by ml/DATASET.md",
+    "commercial_use": "permitted by upstream CC0 declaration; provenance still requires review",
+    "partition_used": "classifier_candidates/dataset_split/train only",
+    "image_count": 2408,
+    "query_count": {
+      "tops": {
+        "total": 1201,
+        "query": 240,
+        "gallery": 961
+      },
+      "bottoms": {
+        "total": 613,
+        "query": 123,
+        "gallery": 490
+      },
+      "dresses": {
+        "total": 192,
+        "query": 38,
+        "gallery": 154
+      },
+      "outerwear": {
+        "total": 146,
+        "query": 29,
+        "gallery": 117
+      },
+      "shoes": {
+        "total": 158,
+        "query": 32,
+        "gallery": 126
+      },
+      "accessories": {
+        "total": 98,
+        "query": 20,
+        "gallery": 78
+      }
+    }
+  },
+  "dataset_audit": {
+    "root": "F:\\Projects\\Dolabi\\dolabi_app\\ml\\experiments\\classifier_candidates\\dataset_split\\train",
+    "labels": [
+      "tops",
+      "bottoms",
+      "dresses",
+      "outerwear",
+      "shoes",
+      "accessories"
+    ],
+    "seed": 42,
+    "query_fraction": 0.2,
+    "phash_distance_threshold": 4,
+    "source_partition": "classifier_candidates/dataset_split/train only",
+    "observed_counts": {
+      "tops": 1232,
+      "bottoms": 626,
+      "dresses": 193,
+      "outerwear": 147,
+      "shoes": 158,
+      "accessories": 98
+    },
+    "valid_images": 2454,
+    "invalid_images": [],
+    "exact_duplicates_removed": 0,
+    "near_duplicates_removed": 24,
+    "cross_label_duplicate_groups_excluded": 1,
+    "unique_images_after_duplicate_audit": 2408,
+    "class_counts": {
+      "tops": {
+        "total": 1201,
+        "query": 240,
+        "gallery": 961
+      },
+      "bottoms": {
+        "total": 613,
+        "query": 123,
+        "gallery": 490
+      },
+      "dresses": {
+        "total": 192,
+        "query": 38,
+        "gallery": 154
+      },
+      "outerwear": {
+        "total": 146,
+        "query": 29,
+        "gallery": 117
+      },
+      "shoes": {
+        "total": 158,
+        "query": 32,
+        "gallery": 126
+      },
+      "accessories": {
+        "total": 98,
+        "query": 20,
+        "gallery": 78
+      }
+    },
+    "query_group_count": 482,
+    "gallery_group_count": 1926,
+    "duplicate_group_leakage": false,
+    "dataset_fingerprint": "449166525d8c1e5605e2a4e3d72f60910f910e2cd690e24a79a59b9e94f4a285"
+  },
+  "model": {
+    "id": "Marqo/marqo-fashionCLIP",
+    "revision": "44f4c655124ed71e90cbf528d82f508d69d8a81b",
+    "license": "Apache-2.0 (Hugging Face model-card metadata)",
+    "loaded": false,
+    "weights_downloaded_this_run": false,
+    "load_error": "Could not load Marqo/marqo-fashionCLIP@44f4c655124ed71e90cbf528d82f508d69d8a81b. Check network access, the pinned revision, and the isolated Hugging Face cache at F:\\Projects\\Dolabi\\dolabi_app\\ml\\experiments\\fashionclip_benchmark\\.cache\\huggingface: (\"Connection broken: ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)\", ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+  },
+  "environment": {
+    "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 94 Stepping 3, GenuineIntel",
+    "logical_cpu_count": 8,
+    "psutil_version": "7.0.0",
+    "numpy_version": "2.2.6",
+    "torch_version": "2.7.1+cpu",
+    "cuda_available": false,
+    "cuda_device": null,
+    "transformers_version": "4.52.4"
+  },
+  "status": "model_load_blocked",
+  "runtime": {
+    "model_load_seconds": null,
+    "inference": "Not measured because the pinned model could not be loaded"
+  }
+}

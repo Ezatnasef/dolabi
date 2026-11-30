@@ -1,0 +1,398 @@
+{
+  "@@locale": "en",
+  "appTitle": "Dolabi",
+  "welcomeTagline": "Your style, thoughtfully styled.",
+  "welcomeSignIn": "Already have an account? Sign in",
+  "home": "Home",
+  "closet": "Closet",
+  "outfits": "Outfits",
+  "planner": "Planner",
+  "profile": "Profile",
+  "welcome": "Welcome to your style",
+  "welcomeSubtitle": "A little more you, every day.",
+  "goodMorning": "Good morning",
+  "goodAfternoon": "Good afternoon",
+  "goodEvening": "Good evening",
+  "todaysEdit": "TODAY'S EDIT",
+  "weatherFallback": "A lovely day to get dressed",
+  "weatherNote": "Weather is a local demo forecast",
+  "outfitOfDay": "Outfit of the day",
+  "discoverLook": "Discover your look",
+  "quickActions": "Quick actions",
+  "addItem": "Add item",
+  "planOutfit": "Plan outfit",
+  "tryOn": "Try on",
+  "recentlyAdded": "Recently added",
+  "seeAll": "See all",
+  "wardrobeHealth": "Wardrobe health",
+  "unwornInsight": "A few pieces are ready for a little love.",
+  "pieces": "pieces",
+  "searchWardrobe": "Search your wardrobe",
+  "all": "All",
+  "favorites": "Favorites",
+  "laundry": "Laundry",
+  "noItems": "Your wardrobe starts here",
+  "noItemsSubtitle": "Add a favorite piece and your digital closet will come to life.",
+  "clearFilters": "Clear filters",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "edit": "Edit",
+  "name": "Name",
+  "city": "City",
+  "gender": "Gender",
+  "stylePreferences": "Your style",
+  "casual": "Casual",
+  "university": "University",
+  "smart": "Smart",
+  "sporty": "Sporty",
+  "modest": "Modest",
+  "streetwear": "Streetwear",
+  "category": "Category",
+  "color": "Color",
+  "colorHue": "Hue",
+  "colorSaturation": "Saturation",
+  "colorBrightness": "Brightness",
+  "colorIvory": "Ivory",
+  "colorBlack": "Black",
+  "colorSage": "Sage",
+  "colorBlue": "Blue",
+  "colorRose": "Rose",
+  "colorCamel": "Camel",
+  "colorLilac": "Lilac",
+  "colorWhite": "White",
+  "colorSand": "Sand",
+  "colorInk": "Ink",
+  "colorDenim": "Denim",
+  "colorChestnut": "Chestnut",
+  "colorOlive": "Olive",
+  "season": "Season",
+  "material": "Material",
+  "materialLinen": "Linen",
+  "materialCotton": "Cotton",
+  "materialLinenBlend": "Linen blend",
+  "materialDenim": "Denim",
+  "materialCottonKnit": "Cotton knit",
+  "materialCanvas": "Canvas",
+  "materialLeather": "Leather",
+  "materialVeganLeather": "Vegan leather",
+  "materialViscose": "Viscose",
+  "brand": "Brand",
+  "notes": "Notes",
+  "spring": "Spring",
+  "summer": "Summer",
+  "autumn": "Autumn",
+  "winter": "Winter",
+  "tops": "Tops",
+  "bottoms": "Bottoms",
+  "dresses": "Dresses",
+  "outerwear": "Outerwear",
+  "shoes": "Shoes",
+  "bags": "Bags",
+  "accessories": "Accessories",
+  "suggestedLooks": "Made for today",
+  "savedLooks": "Saved looks",
+  "occasion": "Occasion",
+  "work": "Work",
+  "business": "Business",
+  "formal": "Formal",
+  "wedding": "Wedding",
+  "sport": "Sport",
+  "party": "Party",
+  "date": "Date",
+  "travel": "Travel",
+  "prayer": "Prayer",
+  "dinner": "Dinner",
+  "familyGathering": "Family Gathering",
+  "interview": "Interview",
+  "graduation": "Graduation",
+  "wearToday": "Wear today",
+  "buildLook": "Build a look",
+  "demoSoftSunday": "Soft Sunday",
+  "demoCityPolished": "City Polished",
+  "outfitBuilderReason": "Your own combination",
+  "@suggestedLookNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "noSavedLooks": "No saved looks yet",
+  "plannerTitle": "Your style, on schedule",
+  "tapDate": "Choose a day to plan an outfit",
+  "noPlan": "Nothing planned for this day",
+  "tryOnTitle": "See it on you",
+  "privacyNote": "Your photos stay on this device unless you choose to share them. Try-on results are stored locally; Kaggle processing happens outside Dolabi.",
+  "classifierUnavailable": "Photo saved on this device. Automatic tagging is not connected yet; please review and enter the details yourself.",
+  "classifierLowConfidence": "The suggested tags may not be accurate. Please review them before saving.",
+  "classifierTagsApplied": "Suggested tags added. Please review them before saving.",
+  "addPersonPhoto": "Add your photo",
+  "generatePreview": "Generate preview",
+  "previewReady": "Your preview is ready",
+  "profileTitle": "Your style profile",
+  "settings": "Settings",
+  "theme": "Appearance",
+  "system": "System",
+  "light": "Light",
+  "dark": "Dark",
+  "language": "Language",
+  "english": "English",
+  "arabic": "العربية",
+  "temperatureUnit": "Temperature",
+  "notifications": "Notifications",
+  "celsius": "Celsius",
+  "fahrenheit": "Fahrenheit",
+  "statsTitle": "Your wardrobe, at a glance",
+  "laundryTitle": "Freshen up your rotation",
+  "markClean": "Mark all clean",
+  "emptyLaundry": "Everything is fresh",
+  "about": "About Dolabi",
+  "exportBackup": "Export wardrobe backup",
+  "importBackup": "Import wardrobe backup",
+  "clearData": "Clear all data",
+  "onboardingNext": "Next",
+  "skip": "Skip",
+  "getStarted": "Get started",
+  "digitizeTitle": "A closet that knows you",
+  "digitizeDescription": "Bring your wardrobe together, one piece at a time.",
+  "outfitsTitle": "Good outfits, less guesswork",
+  "outfitsDescription": "Discover looks that match your day, weather and style.",
+  "virtualTitle": "Picture the possibility",
+  "virtualDescription": "Your photo stays on this device. Virtual try-on is coming soon.",
+  "analyzing": "Finding the details…",
+  "tryAgain": "Try again",
+  "errorGeneric": "Something went wrong. Please try again.",
+  "noPersonPhoto": "Add a photo in your profile to try on a look.",
+  "itemsInLaundry": "Items in laundry",
+  "totalItems": "Total pieces",
+  "wornMost": "Most worn",
+  "costPerWear": "Cost per wear",
+  "rainy": "Rainy",
+  "sunny": "Sunny",
+  "cloudy": "Cloudy",
+  "breezy": "Breezy",
+  "foggy": "Foggy",
+  "drizzle": "Drizzle",
+  "snowy": "Snowy",
+  "thunderstorm": "Thunderstorm",
+  "weatherAttribution": "Weather data by Open-Meteo.com",
+  "nameHint": "What should we call you?",
+  "cityHint": "e.g. Cairo",
+  "genderWoman": "Woman",
+  "genderMan": "Man",
+  "genderOther": "Prefer not to say",
+  "newItem": "New wardrobe piece",
+  "pickImage": "Choose a photo",
+  "categoryRequired": "Choose a category",
+  "emptySlot": "Choose a piece",
+  "outfitName": "Look name",
+  "saveLook": "Save look",
+  "appearance": "Appearance",
+  "remove": "Remove",
+  "noForecast": "Forecast details are illustrative",
+  "permissionTitle": "A little permission",
+  "permissionCamera": "Allow camera access to photograph wardrobe pieces.",
+  "permissionPhotos": "Allow photo access to choose an image from your library.",
+  "permissionLocation": "Enter a city instead, or allow location while using Dolabi.",
+  "onboardingProfile": "Make it yours",
+  "completeProfile": "Create my wardrobe",
+  "categoryBreakdown": "Pieces by category",
+  "outfitReasonWarm": "A light, breathable look for the warm weather",
+  "outfitReasonCool": "A layered look for a cooler day",
+  "outfitReasonRain": "A practical look for rainy weather",
+  "outfitReasonMild": "An easy, polished look for today",
+  "suggestedLookNumber": "Look {number}",
+  "profileSaved": "Profile saved",
+  "profileDescription": "Your preferences help shape the suggestions you see.",
+  "search": "Search",
+  "gridView": "Grid view",
+  "listView": "List view",
+  "sortNewest": "Newest",
+  "sortMostWorn": "Most worn",
+  "sortLeastWorn": "Least worn",
+  "filterCategory": "Category",
+  "filterColor": "Color",
+  "filterSeason": "Season",
+  "filterStyle": "Style",
+  "onLaundry": "In laundry",
+  "markLaundry": "Add to laundry",
+  "markItemClean": "Mark this item clean",
+  "laundryStartedAt": "Laundry started",
+  "expectedAvailableAt": "Expected available",
+  "laundryReadyNow": "Expected laundry time has passed",
+  "laundryUnavailableMessage": "This item cannot be used right now because it is in laundry. Confirm that it is ready before using it.",
+  "@laundryNotificationBody": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "laundryNotificationTitle": "Dolabi - Laundry",
+  "laundryNotificationBody": "{name} is expected to be ready. Confirm that washing and drying are complete.",
+  "location": "Location",
+  "environment": "Environment",
+  "indoor": "Indoor",
+  "outdoor": "Outdoor",
+  "both": "Both",
+  "locationUniversityCampus": "University Campus",
+  "locationOffice": "Office",
+  "locationRestaurant": "Restaurant",
+  "locationCafe": "Café",
+  "locationShoppingMall": "Shopping Mall",
+  "locationWeddingHall": "Wedding Hall",
+  "locationBeach": "Beach",
+  "locationGym": "Gym",
+  "locationHome": "Home",
+  "locationOutdoorEvent": "Outdoor Event",
+  "locationTravelDestination": "Travel Destination",
+  "locationConferenceVenue": "Conference Venue",
+  "locationSchool": "School",
+  "locationHospital": "Hospital or Clinic",
+  "markFavorite": "Add to favorites",
+  "unmarkFavorite": "Remove from favorites",
+  "saveSuccess": "Saved to your wardrobe",
+  "feedbackLike": "Like",
+  "feedbackDislike": "Not for me",
+  "feedbackRate": "Rate this look",
+  "feedbackThanks": "Thanks — your preferences were updated",
+  "feedbackRating": "Your rating",
+  "deleteConfirm": "Delete this piece from your wardrobe?",
+  "notWornYet": "Not worn yet",
+  "wornCount": "{count, plural, =0{Not worn yet} =1{Worn once} other{Worn {count} times}}",
+  "forecast": "5-day forecast",
+  "statsInsight": "The best wardrobe is the one you love to wear.",
+  "days": "days",
+  "tryOnGenerated": "Your virtual try-on preview",
+  "tryOnPrivacyNotice": "Dolabi does not run inference or upload photos. If you choose to share your person and garment images with Kaggle, they leave this device and are processed by a third party. Use a private Kaggle dataset and remove it and notebook outputs yourself; Dolabi cannot delete remote copies.",
+  "tryOnModelLimit": "The pinned CatVTON workflow is limited to upper-body garments. Lower-body garments and dresses are not supported, and representative male and female results have not yet been validated.",
+  "tryOnSelectTop": "Choose one top from your wardrobe.",
+  "tryOnCreateJob": "Prepare free Kaggle try-on",
+  "tryOnConsentTitle": "Prepare images for Kaggle?",
+  "tryOnConsentMessage": "Dolabi will validate your images and let you mark the clothing area locally. It then places one ZIP package in the system share sheet. Nothing is uploaded automatically. Save it locally, and upload it only to your private Kaggle Dataset if you choose to run inference; Kaggle will process the images outside Dolabi.",
+  "tryOnWaitingInference": "Waiting for you to run inference in Kaggle. Dolabi is not processing these images.",
+  "tryOnNotebookGuidance": "Free manual workflow",
+  "tryOnStepOne": "Create and save/share the single ZIP. Extract it on your device so you can select catvton_kaggle.ipynb separately; the ZIP itself contains person.png, garment.png, manual_mask.png, and instructions.",
+  "tryOnStepTwo": "Sign in to Kaggle, import catvton_kaggle.ipynb, add the ZIP as a private dataset input, and select a free Tesla T4 GPU. Kaggle may require you to enable notebook Internet for the pinned model downloads.",
+  "tryOnStepThree": "Run the notebook cells in order. Inspect the black-and-white mask (white replaces clothing; black preserves the image) before running inference. CatVTON supports upper-body garments only.",
+  "tryOnStepFour": "Download catvton_result.png, return to Dolabi, import it from Photos or Files, review it, then explicitly save or discard it.",
+  "tryOnShareInputs": "Create Kaggle package (ZIP)",
+  "tryOnShareCancelled": "Sharing was cancelled. No images were sent.",
+  "tryOnOpenKaggle": "Open Kaggle",
+  "tryOnMaskTitle": "Mark the clothing area",
+  "tryOnMaskInstructions": "Paint only the clothing region CatVTON should replace. Red shows the marked area; use Erase to correct it, then switch to black-and-white mask view and inspect before continuing.",
+  "tryOnMaskBrush": "Paint",
+  "tryOnMaskErase": "Erase",
+  "tryOnMaskClear": "Clear mask",
+  "tryOnMaskShowOnly": "Show black-and-white mask",
+  "tryOnMaskContinue": "Use this mask",
+  "tryOnImportGallery": "Import result from Photos",
+  "tryOnImportFile": "Import result from Files",
+  "tryOnImportConsentTitle": "Confirm the result source",
+  "tryOnImportConsentMessage": "Only continue if this is a real image generated by the pinned CatVTON Kaggle notebook, not a mock, sample, or edited placeholder. Dolabi validates the image but cannot verify which model created it.",
+  "tryOnPreviewImported": "User-imported image — model source is not verified by Dolabi",
+  "tryOnSaveResult": "Save result on this device",
+  "tryOnDiscardResult": "Discard imported result",
+  "tryOnDeleteResult": "Delete saved result",
+  "tryOnResultSaved": "Result saved privately on this device for the current account.",
+  "tryOnResultDeleted": "Saved result and its local image were deleted.",
+  "tryOnNoSavedResults": "No saved try-on results for this account on this device.",
+  "tryOnGarmentPhotoRequired": "Add a photo to this wardrobe item before using it for a try-on.",
+  "tryOnInputNotSupported": "Choose a valid PNG, JPEG, or WebP image smaller than 20 MB and no larger than 40 million pixels.",
+  "tryOnPersonPhotoPreview": "Person photo preview",
+  "tryOnSelectedGarmentPreview": "Selected garment preview",
+  "tryOnJobFailed": "The image could not be validated or imported. No result was saved.",
+  "tryOnDeleteConfirm": "Delete this saved result and its local image?",
+  "tryOnLocalOnly": "Saved results stay on this device and are separated by account. Guest results are not linked to a signed-in account.",
+  "tryOnKaggleUrlUnavailable": "No hosted copy of the prepared notebook exists. Share the notebook file from Dolabi, then open Kaggle and upload it yourself.",
+  "camera": "Camera",
+  "gallery": "Gallery",
+  "itemSaved": "Saved to your wardrobe",
+  "demoLinenShirt": "Linen shirt",
+  "demoEverydayTee": "Everyday tee",
+  "demoRelaxedBlazer": "Relaxed blazer",
+  "demoWideLegTrousers": "Wide-leg trousers",
+  "demoStraightJeans": "Straight jeans",
+  "demoSoftKnitDress": "Soft knit dress",
+  "demoClassicSneakers": "Classic sneakers",
+  "demoLeatherLoafers": "Leather loafers",
+  "demoCrossbodyBag": "Crossbody bag",
+  "demoLightTrench": "Light trench",
+  "demoEverydayScarf": "Everyday scarf",
+  "demoStripedShirt": "Striped shirt",
+  "viewCloset": "View wardrobe",
+  "outfitPreview": "Outfit preview",
+  "onboardingIntro": "Your style, all in one place",
+  "purchasePrice": "Purchase price",
+  "useLocation": "Use my location",
+  "share": "Share",
+  "moveCategory": "Move category",
+  "leastWorn": "Least worn"
+  ,"notificationRationale": "Allow notifications to receive a reminder the evening before your planned outfit."
+  ,"reminderNotSet": "The outfit was saved, but no reminder was scheduled."
+  ,  "back": "Back"
+  ,"authWelcomeTitle": "Welcome back"
+  ,"authCreateWelcomeTitle": "Create your Dolabi account"
+  ,"authCreateWelcomeSubtitle": "Set up your account to get started with your wardrobe."
+  ,"authWelcomeSubtitle": "Sign in to your account to continue."
+  ,"authCreateAccount": "Create account"
+  ,"authSignIn": "Sign in"
+  ,"authEmail": "Email"
+  ,"authPassword": "Password"
+  ,"authName": "Name"
+  ,"authHaveAccount": "Already have an account? Sign in"
+  ,"authNeedAccount": "New to Dolabi? Create an account"
+  ,"authForgotPassword": "Forgot password?"
+  ,"authEnterEmailForReset": "Enter your email address first."
+  ,"authResetEmailSent": "Password reset email sent."
+  ,"authEnterName": "Enter your name."
+  ,"authEnterEmail": "Enter your email address."
+  ,"authInvalidEmail": "Enter a valid email address."
+  ,"authEnterPassword": "Enter your password."
+  ,"authWeakPassword": "Use a password with at least 6 characters."
+  ,"authEmailAlreadyInUse": "An account already exists for this email."
+  ,"authInvalidCredentials": "The email or password is incorrect."
+  ,"authTooManyRequests": "Too many attempts. Please wait and try again."
+  ,"authNetworkError": "Check your internet connection and try again."
+  ,"authUnknownError": "We couldn't sign you in. Please try again."
+  ,"authRateLimited": "Too many attempts. Wait a few minutes, then try once."
+  ,"authServiceUnavailable": "Email accounts are not connected yet. You can continue on this device."
+  ,"authContinueLocal": "Continue without an account"
+  ,"authCheckEmail": "Check your email to confirm your account, then sign in."
+  ,"authEmailNotConfirmed": "Confirm your email from the message we sent, then sign in."
+  ,"authLocalDataNotice": "Your wardrobe stays on this device. It is not synced to your account or other devices."
+  ,"authLocalAccountDataNotice": "Each account on this device has a separate wardrobe. Signing out keeps this account's data here."
+  ,"authShowPassword": "Show password"
+  ,"authHidePassword": "Hide password"
+  ,"accountSignedIn": "Signed in account"
+  ,"accountSignOut": "Sign out"
+  ,"authSignOutConfirm": "Sign out? This account's data stays on this device and will be available when you sign back in."
+  ,"accountDelete": "Delete account"
+  ,"accountDeleteTitle": "Delete account permanently?"
+  ,"accountDeleteWarning": "This permanently deletes your account, cloud wardrobe, outfits, plans, photos, and account data on this device. This cannot be undone."
+  ,"accountDeletePasswordTitle": "Verify your password"
+  ,"accountDeleteInProgress": "Deleting account..."
+  ,"accountDeleteSuccess": "Your account and its data were deleted."
+  ,"accountDeleteFailed": "We couldn't complete account deletion. Your account may still be active. Please try again."
+  ,"accountDeletePartialFailure": "Your account was deleted, but some local files or reminders could not be removed from this device. Contact support."
+  ,"tryOnChooseTemporaryPhoto": "Choose a temporary photo"
+  ,"tryOnRemoteSubmit": "Try on with Dolabi GPU"
+  ,"tryOnRemoteConsentTitle": "Process this photo with Dolabi?"
+  ,"tryOnRemoteConsentMessage": "Your person photo and selected garment will be uploaded to Dolabi's private backend and processed by its configured GPU provider. The temporary person photo is deleted after processing; an unsaved result expires after 30 days. Continue only if you consent."
+  ,"tryOnRemoteUploading": "Uploading your temporary photo securely…"
+  ,"tryOnRemoteQueued": "Your try-on is queued."
+  ,"tryOnRemoteProcessing": "CatVTON is processing your try-on."
+  ,"tryOnRemoteCompleted": "Your CatVTON result is ready."
+  ,"tryOnRemoteFailed": "The try-on could not be completed. You can try again or use the manual Kaggle workflow."
+  ,"tryOnRemoteCancelled": "The try-on was cancelled."
+  ,"tryOnRemoteExpired": "This try-on has expired."
+  ,"tryOnRemoteRetry": "Retry try-on"
+  ,"tryOnRemoteDelete": "Delete remote try-on"
+  ,"tryOnRemoteResume": "Open try-on"
+  ,"tryOnRemoteSave": "Save result on this device"
+  ,"tryOnRemoteSyncRequired": "Sync this wardrobe item to your account before using Dolabi GPU try-on."
+  ,"tryOnRemoteUnavailable": "Dolabi GPU try-on is not available. You can use the manual Kaggle workflow."
+  ,"tryOnRemoteNetworkError": "A network error interrupted the try-on. Your request can be resumed safely."
+  ,"tryOnRemoteAccountChanged": "Your account changed. The previous account's try-on was cleared."
+  ,"tryOnRemoteNeedTemporaryPhoto": "Choose a temporary photo for backend processing. Your profile photo will not be changed."
+  ,"tryOnRemoteSaveSyncFailed": "The result was saved on this device, but server retention could not be updated. The remote copy may expire."
+}

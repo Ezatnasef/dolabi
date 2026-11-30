@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="30" font-size="20" font-family="sans-serif">FashionCLIP category retrieval (category-label proxy)</text>
+<rect x="100" y="323.7" width="78" height="1.3" fill="#536dfe"/>
+<text x="100" y="316.7" font-size="13" font-family="sans-serif">0.005</text>
+<text x="94" y="348" font-size="12" font-family="sans-serif">tops</text>
+<rect x="220" y="322.4" width="78" height="2.6" fill="#536dfe"/>
+<text x="220" y="315.4" font-size="13" font-family="sans-serif">0.010</text>
+<text x="214" y="348" font-size="12" font-family="sans-serif">bottoms</text>
+<rect x="340" y="318.2" width="78" height="6.8" fill="#536dfe"/>
+<text x="340" y="311.2" font-size="13" font-family="sans-serif">0.026</text>
+<text x="334" y="348" font-size="12" font-family="sans-serif">dresses</text>
+<rect x="460" y="316.4" width="78" height="8.6" fill="#536dfe"/>
+<text x="460" y="309.4" font-size="13" font-family="sans-serif">0.033</text>
+<text x="454" y="348" font-size="12" font-family="sans-serif">outerwear</text>
+<rect x="580" y="314.7" width="78" height="10.3" fill="#536dfe"/>
+<text x="580" y="307.7" font-size="13" font-family="sans-serif">0.039</text>
+<text x="574" y="348" font-size="12" font-family="sans-serif">shoes</text>
+<rect x="700" y="308.7" width="78" height="16.3" fill="#536dfe"/>
+<text x="700" y="301.7" font-size="13" font-family="sans-serif">0.063</text>
+<text x="694" y="348" font-size="12" font-family="sans-serif">accessories</text>
+<line x1="90" y1="325" x2="875" y2="325" stroke="#444"/>
+<text x="20" y="400" font-size="12" font-family="sans-serif">Recall@5; relevance means same category label, not human-rated visual similarity.</text>
+</svg>

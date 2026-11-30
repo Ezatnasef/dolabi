@@ -1,0 +1,48 @@
+{
+  "dataset": {
+    "name": "Dolabi FashionCLIP benchmark",
+    "license": "Record the license per image source before evaluation",
+    "commercial_use_verified": false
+  },
+  "images": [
+    {
+      "id": "item-001",
+      "path": "images/item-001.jpg",
+      "category": "tops",
+      "style": ["casual"],
+      "season": ["summer"],
+      "colors": ["white"],
+      "patterns": ["solid"],
+      "occasion": ["casual"],
+      "garment_type": "t-shirt"
+    },
+    {
+      "id": "item-002",
+      "path": "images/item-002.jpg",
+      "category": "bottoms",
+      "style": ["casual"],
+      "season": ["summer"],
+      "colors": ["blue"],
+      "patterns": ["solid"],
+      "occasion": ["casual"],
+      "garment_type": "jeans"
+    }
+  ],
+  "queries": [
+    {
+      "text": "a casual white summer top",
+      "positive_ids": ["item-001"],
+      "task": "style_color_season"
+    }
+  ],
+  "pairs": [
+    {
+      "left_id": "item-001",
+      "right_id": "item-002",
+      "compatible": true,
+      "kind": "top_bottom",
+      "source": "human",
+      "split": "test"
+    }
+  ]
+}

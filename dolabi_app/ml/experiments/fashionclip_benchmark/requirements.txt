@@ -1,0 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.2.6
+Pillow==11.2.1
+psutil==7.0.0
+torch==2.7.1+cpu
+torchvision==0.22.1+cpu
+transformers==4.52.4
+open_clip_torch==2.32.0
