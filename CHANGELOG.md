@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-11-30
+
+### Repository structure and AI data
+
+- Made `application/dolabi_app/` the authoritative Flutter application.
+- Organized canonical virtual try-on notebooks and classification data under
+  `ai/`, and moved recommendation review data under `ai/datasets/`.
+- Consolidated root-level project reports into `docs/`.
+- Excluded local backups, account-level evidence, and private try-on images
+  from Git publication.
+
 ## 2026-11-29
 
 ### Smart wardrobe enhancement

@@ -1,0 +1,55 @@
+# Local environments and generated output
+.venv/
+.venv-*/
+**/.venv/
+**/venv/
+**/.dart_tool/
+**/.kotlin/
+**/.flutter-plugins*
+**/.pub-cache/
+**/.pytest_cache/
+**/__pycache__/
+**/.cache/
+**/.gradle/
+**/build/
+**/node_modules/
+**/coverage/
+*.pyc
+*.pyo
+*.apk
+*.aab
+*.idsig
+
+# Local credentials and signing material
+**/.env
+**/.env.*
+!**/.env.example
+**/supabase.env.json
+**/local.properties
+**/supabase/.temp/
+**/*service-account*.json
+**/*credentials*.json
+**/*.keystore
+**/*.jks
+**/*.p12
+**/*.pfx
+**/*.pem
+**/*.key
+
+# Local backups and account-level QA evidence
+/docs/final_reports/00_BASELINE/
+/docs/final_reports/*.txt
+/docs/final_reports/*.json
+/docs/final_reports/*.csv
+/docs/evidence/android-qa/scr/
+/testing/evidence/screenshots/
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+
+# Private CatVTON test inputs and generated outputs
+/ai/catvton/inputs/DOLABI_CATVTON_QA_20261129/*.png
+/ai/catvton/inputs/DOLABI_CATVTON_QA_20261129/*.jpg
+/ai/catvton/inputs/DOLABI_CATVTON_QA_20261129/*.jpeg
+/ai/catvton/inputs/DOLABI_CATVTON_QA_20261129/*.zip
+/ai/catvton/outputs/2026-11-29-results/

@@ -1,1 +1,0 @@
-stable_judgment_id,task,query_id,query_text,query_image_path,result_id,result_image_path,result_category,ranking_positions,reviewer_id,provider,model,model_version,prompt_version,timestamp_utc,status,judgment,confidence,explanation,uncertain,attempt_count,error

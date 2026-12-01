@@ -1,0 +1,116 @@
+{
+  "model": "assets\\models\\dolabi_clothing_classifier.tflite",
+  "dataset": "ml\\dataset\\validation",
+  "labels": [
+    "tops",
+    "bottoms",
+    "dresses",
+    "outerwear",
+    "shoes",
+    "accessories"
+  ],
+  "images": 341,
+  "correct": 289,
+  "accuracy": 0.8475073313782991,
+  "error_rate": 0.15249266862170086,
+  "per_class": {
+    "tops": {
+      "images": 159,
+      "correct": 142,
+      "accuracy": 0.8930817610062893,
+      "precision": 0.8554216867469879,
+      "recall": 0.8930817610062893,
+      "f1": 0.8738461538461538
+    },
+    "bottoms": {
+      "images": 86,
+      "correct": 71,
+      "accuracy": 0.8255813953488372,
+      "precision": 0.9594594594594594,
+      "recall": 0.8255813953488372,
+      "f1": 0.8875000000000001
+    },
+    "dresses": {
+      "images": 32,
+      "correct": 18,
+      "accuracy": 0.5625,
+      "precision": 0.6666666666666666,
+      "recall": 0.5625,
+      "f1": 0.6101694915254238
+    },
+    "outerwear": {
+      "images": 24,
+      "correct": 21,
+      "accuracy": 0.875,
+      "precision": 0.5833333333333334,
+      "recall": 0.875,
+      "f1": 0.7000000000000001
+    },
+    "shoes": {
+      "images": 26,
+      "correct": 25,
+      "accuracy": 0.9615384615384616,
+      "precision": 0.9615384615384616,
+      "recall": 0.9615384615384616,
+      "f1": 0.9615384615384616
+    },
+    "accessories": {
+      "images": 14,
+      "correct": 12,
+      "accuracy": 0.8571428571428571,
+      "precision": 1.0,
+      "recall": 0.8571428571428571,
+      "f1": 0.923076923076923
+    }
+  },
+  "confusion_matrix": [
+    [
+      142,
+      0,
+      3,
+      14,
+      0,
+      0
+    ],
+    [
+      8,
+      71,
+      5,
+      1,
+      1,
+      0
+    ],
+    [
+      12,
+      2,
+      18,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      21,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      25,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      0,
+      12
+    ]
+  ]
+}

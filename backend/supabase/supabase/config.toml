@@ -1,0 +1,2 @@
+[functions.try-on-jobs]
+verify_jwt = false
