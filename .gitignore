@@ -43,6 +43,7 @@
 /docs/final_reports/*.csv
 /docs/evidence/android-qa/scr/
 /testing/evidence/screenshots/
+/testing/evidence/logs/
 **/*.db
 **/*.sqlite
 **/*.sqlite3

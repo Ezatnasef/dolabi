@@ -7,6 +7,7 @@ import 'package:tflite_flutter/tflite_flutter.dart';
 
 import '../../shared/models/models.dart';
 import 'clothing_classifier.dart';
+import 'clothing_color_estimator.dart';
 
 TfliteClothingClassifier createPlatformTfliteClothingClassifier() =>
     _NativeTfliteClothingClassifier();
@@ -36,7 +37,7 @@ class _NativeTfliteClothingClassifier implements TfliteClothingClassifier {
       interpreter.run(input, output);
       final prediction = _bestPrediction(_flattenTensor(output), labels);
       if (prediction == null) return null;
-      final color = _dominantColor(decoded);
+      final color = estimateClothingColor(decoded);
       return ClothingTags(
         category: _categoryForLabel(prediction.label),
         color: color.name,
@@ -160,40 +161,6 @@ class _NativeTfliteClothingClassifier implements TfliteClothingClassifier {
     };
   }
 
-  _ColorSample _dominantColor(image.Image source) {
-    var red = 0;
-    var green = 0;
-    var blue = 0;
-    var count = 0;
-    for (var y = 0; y < source.height; y += 8) {
-      for (var x = 0; x < source.width; x += 8) {
-        final pixel = source.getPixel(x, y);
-        red += pixel.r.toInt();
-        green += pixel.g.toInt();
-        blue += pixel.b.toInt();
-        count++;
-      }
-    }
-    final r = red ~/ count;
-    final g = green ~/ count;
-    final b = blue ~/ count;
-    final name = r > 210 && g > 210 && b > 210
-        ? 'White'
-        : r < 65 && g < 65 && b < 65
-        ? 'Black'
-        : g > r * 1.12 && g > b * 1.05
-        ? 'Sage'
-        : b > r * 1.15
-        ? 'Blue'
-        : r > b * 1.2
-        ? 'Rose'
-        : 'Camel';
-    return _ColorSample(
-      name: name,
-      value: opaqueArgbFromRgb((r << 16) | (g << 8) | b),
-    );
-  }
-
   @override
   void dispose() => _interpreter?.close();
 }
@@ -203,11 +170,4 @@ class _Prediction {
 
   final String label;
   final double confidence;
-}
-
-class _ColorSample {
-  const _ColorSample({required this.name, required this.value});
-
-  final String name;
-  final int value;
 }
