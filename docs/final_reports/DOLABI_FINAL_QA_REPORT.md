@@ -9,6 +9,7 @@
 | Rebuilt debug APK install | PASS | Updated APK installed on the isolated API 37 emulator; SHA-256 recorded below |
 | Final rebuilt debug APK UI launch | PASS | On a cold-booted isolated API 37 emulator, the final APK rendered the actual Flutter sign-in and guest home screens |
 | App ANR on final build | PASS | No Dolabi ANR recorded since the final emulator boot; a transient emulator System UI unresponsive prompt appeared and cleared after choosing Wait |
+| Isolated emulator process stability | BLOCKED | The latest cold-boot command reached `Boot completed` but the emulator process later exited with code `-1073741819`; this host-side exit does not establish an app ANR, but a stable emulator session should be rechecked |
 | Intermediate rebuild startup ANR | BLOCKED | Earlier intermediate APK run recorded `ANR in com.dolabi.app` at 20:46:04 waiting for `FocusEvent`; that run preceded the cold reboot and was not reproducible with the final APK |
 | Guest profile and local persistence | PASS | Disposable `Demo` profile and saved garment remained after force-stop/relaunch and resuming guest mode |
 | Wardrobe create, image upload, edit, search, favorite, laundry, wear, delete | PASS | One local test garment completed these UI actions; test record deleted afterward |
@@ -26,10 +27,11 @@
 | Virtual Try-On full image-to-result flow | NOT TESTED | No person photo was supplied and no remote inference was run; the app correctly requested a profile photo |
 | APK build | PASS locally | Debug APK exists at the path and hash recorded below |
 | Repository root organization | PASS | Root structure follows the approved project layout |
-| Classification dataset audit | PASS | 3,409 valid prepared images; 0 corrupt and 0 exact duplicates in the recorded audit |
-| Official classification split | PASS | 3,068 train / 341 validation / 372 test; 3,781 valid images total |
-| Dataset augmentation outputs | NOT TESTED | Reproducible scripts/configuration exist, but no augmented image set was generated |
-| Near-duplicate audit | NOT TESTED | Hamming-threshold candidates still require manual/quarantine review |
+| Classification dataset audit | PASS | 3,781 official-split images and 3,068 augmented images audited; 0 corrupt images and 0 exact-duplicate groups |
+| Official classification split | PASS | 3,068 train / 341 validation / 372 test; source images and the 341-image production holdout remain unchanged |
+| Dataset augmentation outputs | PASS | 3,068 app-labeled train-only outputs; 123 accessories, 782 bottoms, 241 dresses, 184 outerwear, 198 shoes, 1,540 tops; manifest verifies 3,068 source/output SHA-256 pairs |
+| Dataset source provenance | PASS | Kaggle public metadata checked 2026-12-01; MIT designation and attribution recorded; original acquisition date is not available |
+| Near-duplicate review | BLOCKED | Existing source audit has 3,268 perceptual-hash candidate groups at threshold 3; manual review/quarantine is not complete |
 
 ## Isolated Android demo evidence
 
@@ -52,4 +54,4 @@ The existing production holdout was not regenerated or modified: 341 images, 289
 - Staging credentials are unavailable, so live account separation, private storage, and server/offline synchronization remain blocked.
 - No reliable, free, authorized, programmatically accessible Virtual Try-On endpoint has been verified. The manual Kaggle route is not an automatic in-app inference service.
 - The transient System UI unresponsive prompt observed during cold boot should be rechecked on a less resource-constrained emulator; the final app itself rendered and had no ANR recorded after boot.
-- Training-only augmentation has not been generated. Near-duplicate review, invalid-image handling, and full recommendation/weather scenario coverage remain outstanding.
+- Manual review/quarantine of perceptual near-duplicate candidates and full recommendation/weather scenario coverage remain outstanding.

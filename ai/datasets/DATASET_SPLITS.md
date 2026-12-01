@@ -32,3 +32,10 @@ Any future split must:
 4. Never augment before splitting.
 5. Augment train only.
 6. Preserve the production 341-image holdout unchanged.
+
+The training-only augmented outputs are stored at
+`ai/datasets/classification/augmented/train_seed_42/`. The 3,068 original
+training images map to six app labels (accessories 123, bottoms 782, dresses
+241, outerwear 184, shoes 198, tops 1,540); no validation, test, or production
+holdout image is augmented. Exact source/output file hashes and per-image seeds
+are recorded in that directory's `augmentation_manifest.json`.

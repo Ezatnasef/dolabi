@@ -2,7 +2,7 @@
 
 ## Structure
 
-- `application/dolabi_app` - complete Flutter source and platform folders.
+- `application/dolabi_app` - the only active Flutter application.
 - `ai/models/production` - authoritative shipped TFLite model and labels.
 - `ai/models/model_manifests` - production model metrics and validation.
 - `ai/notebooks/virtual_try_on` - CatVTON and historical IDM-VTON notebooks.
@@ -16,6 +16,11 @@
 - `tools/automation` - existing automation assets.
 - `archive` - placeholders for uncertain/superseded items.
 
+The repository root contains the approved project folders and essential files;
+there is no root-level `dolabi_app`, evidence dump, `reports`, `research`, or
+`automation` directory. `.vscode/tasks.json` is retained as shared workspace
+configuration for the documented Flutter web launch task.
+
 ## Reorganization safeguards
 
 The old root duplicate `dolabi_app`, evidence folders, research, reports,
@@ -27,7 +32,7 @@ folders and the authoritative project directories.
   structure.
 - Build, Gradle cache, `.dart_tool`, pytest cache, and Python cache directories
   were excluded from the reorganized application copy.
-- The original `dolabi_app` project was retained for recovery and reference.
+- No second active Flutter project is retained at the repository root.
 - Notebook asset paths referenced by `pubspec.yaml` were restored and verified.
 - No model, migration, notebook, dataset, license, or inference evidence was
   deleted during reorganization.

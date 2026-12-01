@@ -1,47 +1,93 @@
 # Dataset Quality Report
 
-## Classification
+## Classification source splits
 
-| Metric | Result |
+The locally prepared Fashion Product Images Small subset contains 3,781
+verified images. Its original train/validation/test assignment is preserved.
+
+| Split | Images | Integrity |
+|---|---:|---|
+| Train | 3,068 | Valid; source labels mapped to six app labels |
+| Validation | 341 | Valid; unchanged |
+| Test | 372 | Valid; unchanged |
+| **Total** | **3,781** | **0 corrupt; 0 unsupported modes; 0 exact-duplicate groups** |
+
+### Training class distribution
+
+| App label | Original train | Augmented train |
+|---|---:|---:|
+| accessories | 123 | 123 |
+| bottoms | 782 | 782 |
+| dresses | 241 | 241 |
+| outerwear | 184 | 184 |
+| shoes | 198 | 198 |
+| tops | 1,540 | 1,540 |
+| **Total** | **3,068** | **3,068** |
+
+The augmentation output is one generated image per original training image;
+counts are listed separately and do not replace the originals. Source labels
+are mapped through `ai/datasets/manifests/official_app_label_mapping.json`.
+
+## Training-only augmentation
+
+Output: `ai/datasets/classification/augmented/train_seed_42/`.
+
+| Check | Result |
+|---|---|
+| Generated images | 3,068 |
+| Valid/readable images | 3,068 |
+| Corrupt images | 0 |
+| Unsupported color modes | 0; all outputs RGB |
+| Exact duplicate groups | 0 |
+| Label mapping errors | 0 |
+| Output dimensions | Match each corresponding source image |
+| Source images modified | No |
+| Validation/test/production holdout augmented | No |
+| Manifest rows with source and output SHA-256 | 3,068 |
+| Same-seed reproducibility smoke test | PASS; 34-image fixture, including seeded noise |
+
+The production holdout remains unchanged at 341 images (289 correct, 84.75%).
+The augmentation command, pinned dependencies, exact transforms, and seed
+method are documented in `AUGMENTATION_CONFIG.md`; the generated
+`augmentation_manifest.json` records per-image hashes and class counts.
+
+## Existing prepared classifier subset and baseline
+
+| Metric | Recorded result |
 |---|---:|
-| Prepared training/validation images | 3,409 |
+| App-label prepared subset | 3,409 images |
 | Train | 3,068 |
 | Validation/production holdout | 341 |
-| Source archive extracted images | 3,781 |
-| Source test images | 372 |
 | App labels | 6 |
-| Existing seed-42 candidate split train/val/test | 2,454 / 614 / 341 |
-| Newly generated manifest seed-42 from `dolabi_app/ml/dataset` train/val/test | 2,383 / 508 / 518 |
+| Production holdout accuracy | 289/341 (84.75%) |
 
-## Per-app label balance
+An earlier candidate split manifest uses 2,454/614/341 images. A separate
+seed-42 experiment manifest records 2,383/508/518. Neither replaces the
+official 3,068/341/372 split or the frozen production baseline.
 
-| Label | Train | Holdout |
-|---|---:|---:|
-| accessories | 123 | 14 |
-| bottoms | 782 | 86 |
-| dresses | 241 | 32 |
-| outerwear | 184 | 24 |
-| shoes | 198 | 26 |
-| tops | 1,540 | 159 |
+## Near duplicates and unresolved review
 
-The holdout is a fixed frozen baseline and must not be regenerated.
+The source perceptual-hash report recorded 3,268 candidate groups at Hamming
+threshold 3. These are review candidates, not confirmed duplicates; they have
+not been manually quarantined. No originals were silently removed. The new
+augmentation outputs were checked for exact duplicates, but a full human
+near-duplicate review across original and augmented images remains **BLOCKED**
+pending manual review.
 
-The actual SHA-256 audit of `dolabi_app/ml/dataset` found 3,409 valid images,
-0 corrupt images, 0 unsupported modes, and 0 exact duplicate groups.
-The official source split audit found 3,781 valid images, 0 corrupt images,
-0 unsupported modes, and 0 exact duplicate groups across train, validation,
-and test. A perceptual average-hash check reported 3,268 groups at Hamming
-threshold 3; these are candidates for manual/quarantine review, not silently
-deleted files.
+## Provenance and license
 
-The seed-42 script generated a new manifest from 3,409 inputs:
-2,383 training, 508 validation, and 518 test. It is a manifest for development
-experimentation and is separate from the frozen production 341-image holdout
-and the repository's existing 2,454/614/341 candidate split.
+Kaggle's public metadata currently identifies Fashion Product Images Small as
+MIT-licensed and lists 44,000 products. The local prepared subset contains
+3,781 images. The local acquisition date was not retained. The source page,
+metadata check date, attribution, and this limitation are recorded in
+`DATASET_SOURCE_LINKS.md` and
+`ai/datasets/external_sources/licenses/fashion_product_images_small.md`.
 
-## Quality checks
+## Recommendation and Virtual Try-On
 
-Automated duplicate, near-duplicate, corrupted-image, split-leakage, and
-mask-dimension checks require the dataset scripts in `ai/datasets/scripts`.
-The repository currently has no trustworthy labeled recommendation dataset and
-no broad paired virtual-try-on person/garment/mask dataset.
+- Recommendation review CSV: 42 candidate rows across 11 scenarios; 0 human
+  relevance labels are populated. It is not ground truth and no ranking
+  metric is claimed.
+- Virtual Try-On: no broad, labeled, paired person/garment/mask dataset is
+  present. The CatVTON/IDM-VTON notebooks are research workflows, not an
+  automatically integrated dataset or hosted inference endpoint.

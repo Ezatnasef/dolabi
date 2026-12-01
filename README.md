@@ -7,6 +7,7 @@ Dolabi is a bilingual Flutter wardrobe and outfit-planning application.
 - `application/dolabi_app/` — authoritative Flutter application.
 - `ai/models/production/` — production TFLite clothing classifier.
 - `ai/datasets/classification/splits/` — classification train, validation, and test images.
+- `ai/datasets/classification/augmented/train_seed_42/` — reproducible, training-only augmented images and manifest.
 - `ai/datasets/scripts/` and `ai/datasets/manifests/` — dataset preparation and audit tools.
 - `ai/datasets/recommendation/evaluation/` — recommendation review data (not labeled ground truth).
 - `ai/notebooks/virtual_try_on/` — canonical CatVTON and IDM-VTON Kaggle notebooks.
