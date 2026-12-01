@@ -1,0 +1,6 @@
+tops
+bottoms
+dresses
+outerwear
+shoes
+accessories

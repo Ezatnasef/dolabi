@@ -1,0 +1,10 @@
+metric,train,validation,test,interpretation
+Dataset count,3068,341,372,Official disjoint split; original split preserved
+Training augmentation count,3068,N/A,N/A,Training-only augmented outputs
+Accuracy,NOT AVAILABLE,0.847507,NOT RUN,Verified 289/341 holdout; 372 test not freshly inferred
+Precision macro,NOT AVAILABLE,0.837737,NOT RUN,Derived from stored 341-image confusion matrix
+Recall macro,NOT AVAILABLE,0.829141,NOT RUN,Derived from stored 341-image confusion matrix
+F1 macro,NOT AVAILABLE,0.826022,NOT RUN,Derived from stored 341-image confusion matrix
+Precision weighted,NOT AVAILABLE,0.858824,NOT RUN,Support-weighted from stored holdout
+Recall weighted,NOT AVAILABLE,0.847507,NOT RUN,Support-weighted and equal to holdout accuracy
+F1 weighted,NOT AVAILABLE,0.849018,NOT RUN,Support-weighted from stored holdout

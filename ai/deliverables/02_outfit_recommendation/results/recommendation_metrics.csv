@@ -1,0 +1,9 @@
+metric,train,validation,test,interpretation
+Precision@K,N/A,N/A,NOT CALCULABLE,Human relevance labels missing
+Recall@K,N/A,N/A,NOT CALCULABLE,Human relevance labels missing
+F1@K,N/A,N/A,NOT CALCULABLE,Human relevance labels missing
+NDCG@K,N/A,N/A,NOT CALCULABLE,Human relevance labels missing
+MAP@K,N/A,N/A,NOT CALCULABLE,No human ground truth
+Hit Rate@K,N/A,N/A,NOT CALCULABLE,No human ground truth
+MRR,N/A,N/A,NOT CALCULABLE,No human ground truth
+Regression validity,N/A,PASS: focused suite run,NOT RUN in final package test,A separate Flutter test run passed 67 focused tests.

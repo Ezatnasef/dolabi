@@ -1,0 +1,11 @@
+{
+  "model_status": "RULE_BASED",
+  "human_relevance_labels_populated": 0,
+  "rows": 42,
+  "scenarios": 11,
+  "engine_counts": {
+    "production_rule_based": 14,
+    "experimental_candidate_generator": 28
+  },
+  "ranking_metrics": "NOT CALCULABLE"
+}

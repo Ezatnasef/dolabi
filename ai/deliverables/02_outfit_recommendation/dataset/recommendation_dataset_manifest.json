@@ -1,0 +1,14 @@
+{
+  "file": "recommendation_review.csv",
+  "data_kind": "synthetic review candidates; not labeled ground truth",
+  "source_in_repository": "ai/datasets/recommendation/evaluation/DOLABI_RECOMMENDATION_HUMAN_REVIEW.csv",
+  "row_count": 42,
+  "scenario_count": 11,
+  "engine_counts": {
+    "production_rule_based": 14,
+    "experimental_candidate_generator": 28
+  },
+  "human_relevance_labels_populated": 0,
+  "human_notes_populated": 0,
+  "sha256": "1982c8be951c3aab84857809f64c8506026bf998538c7127e0e3321b2124e3f7"
+}

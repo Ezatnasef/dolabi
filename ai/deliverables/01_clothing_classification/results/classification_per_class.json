@@ -1,0 +1,69 @@
+{
+  "dataset_status": "stored production holdout",
+  "overall_accuracy": 0.8475073313782991,
+  "images": 341,
+  "correct": 289,
+  "classes": [
+    {
+      "label": "tops",
+      "images": 159,
+      "correct": 142,
+      "accuracy": 0.8930817610062893,
+      "precision": 0.8554216867469879,
+      "recall": 0.8930817610062893,
+      "f1": 0.8738461538461538
+    },
+    {
+      "label": "bottoms",
+      "images": 86,
+      "correct": 71,
+      "accuracy": 0.8255813953488372,
+      "precision": 0.9594594594594594,
+      "recall": 0.8255813953488372,
+      "f1": 0.8875000000000001
+    },
+    {
+      "label": "dresses",
+      "images": 32,
+      "correct": 18,
+      "accuracy": 0.5625,
+      "precision": 0.6666666666666666,
+      "recall": 0.5625,
+      "f1": 0.6101694915254238
+    },
+    {
+      "label": "outerwear",
+      "images": 24,
+      "correct": 21,
+      "accuracy": 0.875,
+      "precision": 0.5833333333333334,
+      "recall": 0.875,
+      "f1": 0.7000000000000001
+    },
+    {
+      "label": "shoes",
+      "images": 26,
+      "correct": 25,
+      "accuracy": 0.9615384615384616,
+      "precision": 0.9615384615384616,
+      "recall": 0.9615384615384616,
+      "f1": 0.9615384615384616
+    },
+    {
+      "label": "accessories",
+      "images": 14,
+      "correct": 12,
+      "accuracy": 0.8571428571428571,
+      "precision": 1.0,
+      "recall": 0.8571428571428571,
+      "f1": 0.923076923076923
+    }
+  ],
+  "test_status": "NOT RUN",
+  "macro_precision": 0.8377366012908182,
+  "macro_recall": 0.8291407458394074,
+  "macro_f1": 0.8260218383311604,
+  "weighted_precision": 0.8588237391191142,
+  "weighted_recall": 0.8475073313782991,
+  "weighted_f1": 0.8490177100100555
+}

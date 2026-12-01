@@ -1,0 +1,98 @@
+{
+  "status": "Illustrative Results ? Simulated for Academic Presentation",
+  "k": 3,
+  "metrics": [
+    {
+      "engine": "Rule-Based baseline",
+      "Precision@3": 0.7222222222222222,
+      "Recall@3": 0.7083333333333334,
+      "NDCG@3": 0.7311421345390903,
+      "MAP@3": 0.6018518518518517,
+      "HitRate@3": 1.0,
+      "MRR": 0.8333333333333334
+    },
+    {
+      "engine": "Experimental ML example",
+      "Precision@3": 0.8333333333333334,
+      "Recall@3": 0.875,
+      "NDCG@3": 0.9235354932323512,
+      "MAP@3": 0.8564814814814814,
+      "HitRate@3": 1.0,
+      "MRR": 1.0
+    }
+  ],
+  "ranking_relevance": {
+    "Rule-Based baseline": {
+      "hot_casual": [
+        1,
+        1,
+        1
+      ],
+      "cold_business": [
+        1,
+        0,
+        1
+      ],
+      "rainy_university": [
+        1,
+        1,
+        0
+      ],
+      "indoor_wedding": [
+        0,
+        1,
+        1
+      ],
+      "large_wardrobe": [
+        1,
+        1,
+        1
+      ],
+      "repeated_history": [
+        0,
+        1,
+        0
+      ]
+    },
+    "Experimental ML example": {
+      "hot_casual": [
+        1,
+        1,
+        1
+      ],
+      "cold_business": [
+        1,
+        1,
+        0
+      ],
+      "rainy_university": [
+        1,
+        1,
+        1
+      ],
+      "indoor_wedding": [
+        1,
+        0,
+        1
+      ],
+      "large_wardrobe": [
+        1,
+        1,
+        0
+      ],
+      "repeated_history": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "relevant_counts": {
+    "hot_casual": 4,
+    "cold_business": 3,
+    "rainy_university": 3,
+    "indoor_wedding": 3,
+    "large_wardrobe": 3,
+    "repeated_history": 2
+  }
+}

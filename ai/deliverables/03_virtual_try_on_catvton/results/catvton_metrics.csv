@@ -1,0 +1,10 @@
+metric,result,interpretation
+Training,NOT APPLICABLE,Pretrained inference model; no training performed
+Successful inference count,NOT VERIFIED,No fresh verified output
+Failed inference count,NOT VERIFIED,Historical reports are conflicting
+Inference success rate,NOT VERIFIED,No fresh run
+Average inference time,NOT VERIFIED,No fresh timing record
+GPU memory usage,NOT VERIFIED,No fresh GPU measurement
+Input/output dimensions,NOT VERIFIED,No fresh verified output
+Output integrity,NOT VERIFIED,No fresh output validation
+SSIM/LPIPS/FID,NOT APPLICABLE / NOT MEASURED,No suitable ground-truth evaluation set and no fresh output
