@@ -17,15 +17,15 @@ Last verified: 2026-12-02
 | Flutter web build | PASS | `flutter build web` completed; the optional Wasm dry run reported the `tflite_flutter` dependency's `dart:ffi` incompatibility. |
 | Android install and app launch | PASS | The exact debug APK was built and SHA-256 matched `18A930...C27A`; an isolated API 37 AVD remains available. |
 | Web real-browser runtime | PASS | Built web app opened at desktop and mobile viewports; guest setup, image selection, manual tagging, save, closet search, favorite, detail/edit, and category filter were exercised. No console/page/network errors were observed in reload smoke tests. |
-| Supabase live environment | BLOCKED | Docker/Supabase local stack unavailable and project creation returned `Forbidden`; no staging credentials or active isolated test project. |
-| Two-account authentication and RLS isolation | NOT TESTED | No test project or credentials were available; no accounts were created. |
+| Supabase live environment | BLOCKED | Docker is absent, the linked project is INACTIVE, project creation returned `Forbidden`, and PostgreSQL fallback download returned HTTP 403. |
+| Two-account authentication and RLS isolation | BLOCKED | No test project or credentials were available; no accounts were created. |
 | Clothing classifier asset | PASS | Model exists; SHA-256 `9F7463FF...887B1` was recorded. |
 | Clothing classifier Web fallback | PASS | Web no longer fabricates dimensions-based tags or fixed `0.66` confidence; real browser verified an explicit manual-entry notice after image selection. |
 | Clothing classifier Android inference | NOT TESTED | TFLite asset and integration were inspected; fresh on-device image inference could not be confirmed. |
 | Recommendation behavior | PASS | Flutter unit/widget suite passes; behavior is rule-based, not claimed as ML. |
 | CatVTON input files | PASS | Local QA files have matching person/mask dimensions and a binary mask; images remain local. |
-| Fresh CatVTON inference and save/restore E2E | NOT TESTED | No new Kaggle/GPU inference was run; historical or illustrative output is not counted. |
-| GitHub delivery | PASS | Verified commit `5f7c8ab` is pushed to `cleanup/autonomous-20261130`; local and remote HEAD match. |
+| Fresh CatVTON inference and save/restore E2E | BLOCKED | Kaggle T4 and inputs were verified, but no fresh output image or hash was produced. |
+| GitHub delivery | IN PROGRESS | Verified blocker evidence is ready for commit and push. |
 
 ## Completed changes
 

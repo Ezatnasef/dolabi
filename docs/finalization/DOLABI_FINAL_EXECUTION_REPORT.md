@@ -21,8 +21,8 @@ The active Flutter application is `application/dolabi_app`. The historical backu
 | Web build | PASS | `flutter build web` completed; rerun with `--no-wasm-dry-run` completed without the SDK dry-run crash. |
 | Web browser runtime | PASS | Chrome real-browser desktop/mobile smoke test passed for auth guest entry, onboarding, profile setup, image selection, manual tagging, save, search, favorite, details, edit, and category filtering. Reload produced no console, page, or failed-request errors. |
 | Emulator installation and launch | PASS | A dedicated API 37 AVD launched the app to Sign in and guest Home; primary Pixel AVD was not used. |
-| Live database and account tests | BLOCKED | No staging project credentials are configured, project creation returned `Forbidden`, and no working local Supabase/Docker toolchain is available. |
-| CatVTON fresh inference | IN PROGRESS | Kaggle session started a T4 session, and the notebook showed CPU/PyTorch/CUDA and free-VRAM preflight PASS. Final output requires a fresh run result to complete. |
+| Live database and account tests | BLOCKED | The only authenticated project is inactive. Project creation returned `Forbidden`; Docker is absent; PostgreSQL fallback download was denied HTTP 403. |
+| CatVTON fresh inference | BLOCKED | Kaggle T4 session and synthetic inputs were verified, but no fresh result or output hash was produced. |
 
 ## APK artifact
 
@@ -69,5 +69,5 @@ Local person/garment/mask QA PNGs are ignored by Git. No Supabase credentials or
 ## External blockers
 
 - Separate Supabase staging credentials or a functioning Supabase local stack.
-- Kaggle session and available free GPU for a fresh CatVTON inference.
+- Kaggle dependency/model preparation has not produced a fresh CatVTON result, and no output hash or app integration result exists.
 - Full manual device CRUD and account flows remain unverified.

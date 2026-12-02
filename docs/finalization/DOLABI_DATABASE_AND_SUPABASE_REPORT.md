@@ -6,8 +6,10 @@ Date: 2026-12-02
 
 | Check | Status | Result |
 |---|---|---|
-| Supabase staging configuration | BLOCKED | `supabase.env.example.json` contains placeholder values only; no staging values were available. |
-| Local Supabase stack | BLOCKED | Docker is not installed and no usable local Supabase stack is available. Supabase project creation returned `Forbidden`. |
+| Supabase staging configuration | BLOCKED | The only authenticated project is `Dolabi Project` (`xlhfwkodzfefsfnenijb`) and it is `INACTIVE`. It was not modified or used for test data. |
+| Project creation | BLOCKED | A previous test-project creation returned `Forbidden`; project creation approval or owner-only organization access is required. |
+| Local Supabase stack | BLOCKED | Docker is not installed and the executable is absent. `npx supabase 3.5.0 db push --dry-run` confirms it cannot reach `127.0.0.1:54322`. |
+| PostgreSQL fallback | BLOCKED | PostgreSQL 17 was discovered and an installation attempt was made, but the winget package download was denied with HTTP 403. |
 | Migration files reviewed | PASS | Four SQL migration files were inspected statically. |
 | Migration execution | NOT TESTED | No database instance was available. |
 | Authentication with two test users | NOT TESTED | No accounts were created; credentials and staging environment were unavailable. |

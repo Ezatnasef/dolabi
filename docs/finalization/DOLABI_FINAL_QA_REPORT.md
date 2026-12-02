@@ -27,7 +27,7 @@ Date: 2026-12-02
 | Recommendation engine | PASS | Automated Flutter suite passed. Engine is rule-based; no production-user/session integration was verified. |
 | Classifier inference | NOT TESTED | Model asset exists, but no fresh image inference was run. |
 | Arabic/English, RTL/LTR, light/dark on device | NOT TESTED | Device UI opened, but language, direction, and theme variants were not switched and checked. |
-| CatVTON inference and result save/reopen | NOT TESTED | The Try-On information screen opened; no model inference or result persistence was attempted. |
+| CatVTON inference and result save/reopen | BLOCKED | Kaggle inputs and T4 environment were verified, but no fresh result existed to import or reopen. |
 | Two-account isolation / live RLS | NOT TESTED | No database environment was available. |
 | Web browser runtime | PASS | Real browser at 390x844 and 1440x900; guest setup, image upload, manual tagging fallback, save, closet search/filter/favorite/detail/edit were exercised. Reload had no console/page/failed-network errors. |
 

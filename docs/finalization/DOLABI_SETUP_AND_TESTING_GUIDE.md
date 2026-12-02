@@ -46,6 +46,10 @@ Use a dedicated QA AVD, not the user's primary Pixel AVD. A smoke test on `Dolab
 
 Only run migrations and the SQL RLS tests against an isolated development/staging project. The local `supabase.env.example.json` contains placeholders. The RLS pgTAP suite is `supabase/tests/try_on_jobs_rls.test.sql`; it has not been executed because the Supabase CLI and Docker are unavailable in this environment.
 
+Current blocker verification: the authenticated account sees only `Dolabi Project` (`xlhfwkodzfefsfnenijb`), with status `INACTIVE`; project creation is denied with `Forbidden`; Docker is absent; a PostgreSQL 17 fallback package download is denied with HTTP 403. The exact required owner action is to provide or authorize an isolated staging project and its publishable URL/key, or grant a functioning Docker/PostgreSQL environment.
+
 ## CatVTON
 
 The current integration is a manual Kaggle workflow. Use the pinned revisions in the Kaggle notebook, inspect the mask before inference, and do not treat historical/illustrative images as fresh inference evidence. The test image inputs are local and excluded from Git.
+
+Current blocker verification: Kaggle started a Tesla T4 session and created synthetic 768x1024 Kaggle inputs, but no fresh `catvton_result.png` or `REAL CATVTON INFERENCE PASS` was produced. The session still requires successful dependency/model completion or a user-visible restart/authentication step before an inference can be validated.
