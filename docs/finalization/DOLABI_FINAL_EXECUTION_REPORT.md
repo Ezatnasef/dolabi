@@ -15,7 +15,7 @@ The active Flutter application is `application/dolabi_app`. The historical backu
 | Workspace Problems panel | PASS | No current workspace diagnostics were reported. |
 | Flutter dependency resolution | PASS | `flutter pub get`. |
 | Flutter analysis | PASS | `flutter analyze`: no issues found. |
-| Flutter tests | PASS | Serial run: 164 passed, 1 skipped. |
+| Flutter tests | PASS | Final serial run: 166 passed, 1 skipped. |
 | Python CatVTON worker tests | PASS | 27 passed. The previous five collection/runtime failures were all due to a test fixture pointing at a nonexistent notebook path; the test now targets the app's actual CatVTON notebook. |
 | Debug APK build | PASS | `flutter build apk --debug` completed successfully. |
 | Web build | PASS | `flutter build web` completed; rerun with `--no-wasm-dry-run` completed without the SDK dry-run crash. |
@@ -29,7 +29,7 @@ The active Flutter application is `application/dolabi_app`. The historical backu
 
 - Path: `application/dolabi_app/build/app/outputs/flutter-apk/app-debug.apk`
 - Size: 575,918,694 bytes
-- SHA-256: `18A93030902BDAD9BE2D155771D83D89EF85D50B4A360AB0F1902AD5A7C6E27A`
+- Final demo-enabled APK SHA-256: `2D4FC6D04AC8DCF5B4E33FB248FAC9545EB2391DFCB47CCC97AB9E8B0D5BEE08`
 - Signing: debug build; no upload signing credentials were used.
 
 The build emitted forward-compatibility warnings for Gradle 8.14.0, Android Gradle Plugin 8.11.1, and Kotlin 2.2.20, plus an Android SDK XML version warning. The build itself succeeded; these toolchain versions were not changed without a tested compatible upgrade.
