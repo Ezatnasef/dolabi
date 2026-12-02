@@ -23,7 +23,7 @@ Last verified: 2026-12-02
 | Recommendation behavior | PASS | Flutter unit/widget suite passes; behavior is rule-based, not claimed as ML. |
 | CatVTON input files | PASS | Local QA files have matching person/mask dimensions and a binary mask; images remain local. |
 | Fresh CatVTON inference and save/restore E2E | NOT TESTED | No new Kaggle/GPU inference was run; historical or illustrative output is not counted. |
-| GitHub delivery | NOT TESTED | Changes have not yet been committed or pushed. |
+| GitHub delivery | PASS | Delivery commit `5aa45c0` and the preceding deliverable commits were pushed to `cleanup/autonomous-20261130`; the remote head was verified. |
 
 ## Completed changes
 
@@ -38,10 +38,9 @@ Last verified: 2026-12-02
 1. Supabase CRUD, authentication, and live RLS checks require a separate staging project or a working local Supabase stack.
 2. CatVTON inference requires a Kaggle session with the pinned model revisions and available free GPU.
 3. Full device CRUD, image-picker/camera, language/theme, and account flows were not exercised; only app startup and screen navigation were verified.
-4. GitHub commit/push is pending final review of all accumulated workspace changes and secret/private-file exclusions.
 
 ## Next steps
 
-- Finish the local diff and secrets/private-file review, then commit and push the verified changes.
-- Keep live Supabase account/RLS checks and CatVTON inference marked `NOT TESTED` unless run against their required environments.
-- Do not treat screen navigation or demo recommendations as proof of backend CRUD, classifier inference, or CatVTON execution.
+- Supply an isolated Supabase staging project or local Supabase/Docker toolchain to run authentication, CRUD, and RLS isolation tests.
+- Run a fresh CatVTON inference in a Kaggle session with the pinned revisions and available free GPU.
+- Keep unexecuted live Supabase, classifier inference, and CatVTON workflows marked `NOT TESTED`/`BLOCKED`; screen navigation is not evidence of those behaviors.
