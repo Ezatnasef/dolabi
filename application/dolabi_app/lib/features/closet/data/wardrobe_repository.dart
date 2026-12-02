@@ -1,9 +1,10 @@
-import 'dart:convert';
 import 'dart:io';
+import 'dart:convert';
 
 import 'package:path/path.dart' as path;
 import 'package:path_provider/path_provider.dart';
 import 'package:sqflite/sqflite.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../../shared/models/models.dart';
 
@@ -23,6 +24,209 @@ abstract interface class WardrobeRepository {
   Future<AppSettings> getSettings();
   Future<void> saveSettings(AppSettings settings);
   Future<void> clearAll();
+}
+
+class DemoPersistentWebRepository implements WardrobeRepository {
+  DemoPersistentWebRepository({
+    required this.preferences,
+    required this.accountId,
+  });
+
+  final SharedPreferences preferences;
+  final String accountId;
+
+  String get _prefix => 'dolabi_demo_$accountId';
+  String get _itemsKey => '${_prefix}_items';
+  String get _outfitsKey => '${_prefix}_outfits';
+  String get _plansKey => '${_prefix}_plans';
+  String get _profileKey => '${_prefix}_profile';
+  String get _settingsKey => '${_prefix}_settings';
+
+  List<Map<String, Object?>> _readMaps(String key) {
+    final raw = preferences.getString(key);
+    if (raw == null || raw.isEmpty) return <Map<String, Object?>>[];
+    return (jsonDecode(raw) as List<Object?>)
+        .cast<Map<String, Object?>>()
+        .toList();
+  }
+
+  Future<void> _writeMaps(String key, List<Map<String, Object?>> values) async {
+    await preferences.setString(key, jsonEncode(values));
+  }
+
+  @override
+  Future<List<ClothingItem>> getItems() async =>
+      _readMaps(_itemsKey).map(ClothingItem.fromDatabase).toList();
+
+  @override
+  Future<int> saveItem(ClothingItem item) async {
+    final items = _readMaps(_itemsKey).map(ClothingItem.fromDatabase).toList();
+    final id = item.id == 0
+        ? (items.fold<int>(0, (max, value) => value.id > max ? value.id : max) +
+              1)
+        : item.id;
+    final saved = item.copyWith(id: id);
+    items.removeWhere((value) => value.id == id);
+    items.add(saved);
+    await _writeMaps(
+      _itemsKey,
+      items.map((value) => value.toDatabase()).toList(),
+    );
+    return id;
+  }
+
+  @override
+  Future<void> deleteItem(int id) async {
+    final items = _readMaps(_itemsKey)
+        .map(ClothingItem.fromDatabase)
+        .where((item) => item.id != id)
+        .toList();
+    await _writeMaps(
+      _itemsKey,
+      items.map((value) => value.toDatabase()).toList(),
+    );
+  }
+
+  @override
+  Future<void> deleteItems(List<int> ids) async {
+    for (final id in ids) {
+      await deleteItem(id);
+    }
+  }
+
+  @override
+  Future<List<Outfit>> getOutfits() async {
+    final rows = _readMaps(_outfitsKey);
+    return rows
+        .map(
+          (row) => Outfit.fromDatabase(
+            row,
+            itemIds: (row['item_ids'] as List<Object?>? ?? const [])
+                .map((value) => value! as int)
+                .toList(),
+          ),
+        )
+        .toList();
+  }
+
+  @override
+  Future<int> saveOutfit(Outfit outfit) async {
+    final rows = _readMaps(_outfitsKey);
+    final id = outfit.id == 0
+        ? (rows.fold<int>(
+                0,
+                (max, row) =>
+                    (row['id']! as int) > max ? row['id']! as int : max,
+              ) +
+              1)
+        : outfit.id;
+    rows.removeWhere((row) => row['id'] == id);
+    final row = outfit.toDatabase()
+      ..['id'] = id
+      ..['item_ids'] = outfit.itemIds;
+    rows.add(row);
+    await _writeMaps(_outfitsKey, rows);
+    return id;
+  }
+
+  @override
+  Future<void> deleteOutfit(int id) async {
+    final rows = _readMaps(_outfitsKey)..removeWhere((row) => row['id'] == id);
+    await _writeMaps(_outfitsKey, rows);
+  }
+
+  @override
+  Future<List<PlannedOutfit>> getPlans() async => _readMaps(_plansKey)
+      .map(
+        (row) => PlannedOutfit(
+          id: row['id']! as int,
+          outfitId: row['outfit_id']! as int,
+          date: DateTime.parse(row['date']! as String),
+          notificationId: row['notification_id'] as int?,
+        ),
+      )
+      .toList();
+
+  @override
+  Future<void> savePlan(PlannedOutfit plan) async {
+    final rows = _readMaps(_plansKey);
+    rows.removeWhere((row) => row['id'] == plan.id);
+    rows.add({
+      'id': plan.id,
+      'outfit_id': plan.outfitId,
+      'date': plan.date.toIso8601String(),
+      'notification_id': plan.notificationId,
+    });
+    await _writeMaps(_plansKey, rows);
+  }
+
+  @override
+  Future<void> deletePlan(int id) async {
+    final rows = _readMaps(_plansKey)..removeWhere((row) => row['id'] == id);
+    await _writeMaps(_plansKey, rows);
+  }
+
+  @override
+  Future<UserProfile> getProfile() async {
+    final rows = _readMaps(_profileKey);
+    if (rows.isEmpty) return const UserProfile();
+    final row = rows.first;
+    return UserProfile(
+      name: row['name']! as String,
+      gender: row['gender']! as String,
+      city: row['city']! as String,
+      stylePreferences: (row['style_preferences'] as List<Object?>? ?? const [])
+          .cast<String>(),
+    );
+  }
+
+  @override
+  Future<void> saveProfile(UserProfile profile) async {
+    await _writeMaps(_profileKey, [
+      {
+        'name': profile.name,
+        'gender': profile.gender,
+        'city': profile.city,
+        'style_preferences': profile.stylePreferences,
+      },
+    ]);
+  }
+
+  @override
+  Future<AppSettings> getSettings() async {
+    final rows = _readMaps(_settingsKey);
+    if (rows.isEmpty) return const AppSettings();
+    final row = rows.first;
+    return AppSettings(
+      theme: ThemeChoice.values.byName(row['theme']! as String),
+      localeCode: row['locale_code']! as String,
+      temperatureUnit: TemperatureUnit.values.byName(
+        row['temperature_unit']! as String,
+      ),
+      notificationsEnabled: row['notifications_enabled'] == true,
+    );
+  }
+
+  @override
+  Future<void> saveSettings(AppSettings settings) async {
+    await _writeMaps(_settingsKey, [
+      {
+        'theme': settings.theme.name,
+        'locale_code': settings.localeCode,
+        'temperature_unit': settings.temperatureUnit.name,
+        'notifications_enabled': settings.notificationsEnabled,
+      },
+    ]);
+  }
+
+  @override
+  Future<void> clearAll() async {
+    await preferences.remove(_itemsKey);
+    await preferences.remove(_outfitsKey);
+    await preferences.remove(_plansKey);
+    await preferences.remove(_profileKey);
+    await preferences.remove(_settingsKey);
+  }
 }
 
 abstract interface class RemoteGarmentIdResolver {

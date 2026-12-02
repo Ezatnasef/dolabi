@@ -1,6 +1,8 @@
 import 'package:dolabi/features/closet/data/wardrobe_repository.dart';
 import 'package:dolabi/shared/models/models.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:dolabi/core/services/auth_service.dart';
 
 void main() {
   late MemoryWardrobeRepository repository;
@@ -65,6 +67,61 @@ void main() {
       final outfit = (await repository.getOutfits()).single;
       expect(outfit.id, outfitId);
       expect(outfit.itemIds, [retainedItemId]);
+    },
+  );
+
+  test('demo Web repositories isolate and persist two accounts', () async {
+    SharedPreferences.setMockInitialValues({});
+    final preferences = await SharedPreferences.getInstance();
+    const accountA = 'd1111111-1111-4111-8111-111111111111';
+    const accountB = 'd2222222-2222-4222-8222-222222222222';
+    final repositoryA = DemoPersistentWebRepository(
+      preferences: preferences,
+      accountId: accountA,
+    );
+    final repositoryB = DemoPersistentWebRepository(
+      preferences: preferences,
+      accountId: accountB,
+    );
+
+    await repositoryA.saveItem(_item());
+    await repositoryB.saveItem(_item().copyWith(name: 'Demo User 2 Shirt'));
+
+    final reopenedA = DemoPersistentWebRepository(
+      preferences: preferences,
+      accountId: accountA,
+    );
+    final reopenedB = DemoPersistentWebRepository(
+      preferences: preferences,
+      accountId: accountB,
+    );
+
+    expect((await reopenedA.getItems()).single.name, 'Linen shirt');
+    expect((await reopenedB.getItems()).single.name, 'Demo User 2 Shirt');
+
+    await reopenedA.deleteItem((await reopenedA.getItems()).single.id);
+    expect(await reopenedA.getItems(), isEmpty);
+    expect((await reopenedB.getItems()).single.name, 'Demo User 2 Shirt');
+  });
+
+  test(
+    'demo auth session persists account choice and isolates identity',
+    () async {
+      SharedPreferences.setMockInitialValues({});
+      final preferences = await SharedPreferences.getInstance();
+      final session = await DemoAuthSession.load(preferences);
+
+      await session.signIn(DemoAuthSession.accountAEmail);
+      expect(session.currentUser?.id, DemoAuthSession.accountAId);
+
+      final reopened = await DemoAuthSession.load(preferences);
+      expect(reopened.currentUser?.id, DemoAuthSession.accountAId);
+
+      await reopened.signIn(DemoAuthSession.accountBEmail);
+      expect(reopened.currentUser?.id, DemoAuthSession.accountBId);
+
+      await reopened.signOut();
+      expect(reopened.currentUser, isNull);
     },
   );
 }

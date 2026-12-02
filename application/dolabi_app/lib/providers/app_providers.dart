@@ -23,8 +23,13 @@ import '../shared/models/models.dart';
 typedef DeleteLocalAccountDatabase = Future<void> Function(String accountId);
 
 final authServiceProvider = Provider<DolabiAuthService>((ref) {
-  return DolabiAuthService(client: ref.watch(supabaseClientProvider));
+  return DolabiAuthService(
+    client: ref.watch(supabaseClientProvider),
+    demoSession: ref.watch(demoAuthSessionProvider),
+  );
 });
+
+final demoAuthSessionProvider = Provider<DemoAuthSession?>((ref) => null);
 
 final supabaseClientProvider = Provider<SupabaseClient?>((ref) => null);
 

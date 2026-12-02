@@ -5,6 +5,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../../core/assets/app_assets.dart';
 import '../../../core/l10n/generated/app_localizations.dart';
+import '../../../core/services/auth_service.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/theme/app_spacing.dart';
 import '../../../providers/app_providers.dart';
@@ -441,6 +442,46 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
                     icon: const Icon(Icons.phone_android_rounded),
                     label: Text(strings.authContinueLocal),
                   ),
+                  if (const bool.fromEnvironment(
+                    'DOLABI_DEMO_MODE',
+                    defaultValue: false,
+                  )) ...[
+                    const SizedBox(height: AppSpacing.sm),
+                    const Text(
+                      'DEMO / LOCAL MODE — account data is isolated only by this app.',
+                      textAlign: TextAlign.center,
+                    ),
+                    const SizedBox(height: AppSpacing.sm),
+                    OutlinedButton(
+                      onPressed: _busy
+                          ? null
+                          : () async {
+                              await ref
+                                  .read(authServiceProvider)
+                                  .signIn(
+                                    email: DemoAuthSession.accountAEmail,
+                                    password: '',
+                                  );
+                              await _continueToApp();
+                            },
+                      child: const Text('Demo User 1'),
+                    ),
+                    const SizedBox(height: AppSpacing.sm),
+                    OutlinedButton(
+                      onPressed: _busy
+                          ? null
+                          : () async {
+                              await ref
+                                  .read(authServiceProvider)
+                                  .signIn(
+                                    email: DemoAuthSession.accountBEmail,
+                                    password: '',
+                                  );
+                              await _continueToApp();
+                            },
+                      child: const Text('Demo User 2'),
+                    ),
+                  ],
                 ],
                 const SizedBox(height: AppSpacing.md),
                 TextButton(

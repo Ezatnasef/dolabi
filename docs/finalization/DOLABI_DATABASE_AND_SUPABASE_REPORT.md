@@ -10,6 +10,8 @@ Date: 2026-12-02
 | Project creation | BLOCKED | A previous test-project creation returned `Forbidden`; project creation approval or owner-only organization access is required. |
 | Local Supabase stack | BLOCKED | Docker is not installed and the executable is absent. `npx supabase 3.5.0 db push --dry-run` confirms it cannot reach `127.0.0.1:54322`. |
 | PostgreSQL fallback | BLOCKED | PostgreSQL 17 was discovered and an installation attempt was made, but the winget package download was denied with HTTP 403. |
+| Local two-user demo fallback | PASS | Development-only Demo User 1 and Demo User 2 selectors were implemented. Android SQLite is already account-database scoped. Web uses separate SharedPreferences-backed repositories keyed by account ID. |
+| Demo account isolation in browser | PASS | User A created `Demo A Shirt`, signed out, refreshed, and reopened it. User B then opened an empty closet and did not see User A's item. |
 | Migration files reviewed | PASS | Four SQL migration files were inspected statically. |
 | Migration execution | NOT TESTED | No database instance was available. |
 | Authentication with two test users | NOT TESTED | No accounts were created; credentials and staging environment were unavailable. |

@@ -43,7 +43,14 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
     Future<void>.delayed(const Duration(milliseconds: 500), () async {
       if (!mounted) return;
       final auth = ref.read(authServiceProvider);
-      if (!auth.isConfigured || auth.currentUser == null) return;
+      if ((!auth.isConfigured && !auth.isDemoMode) ||
+          auth.currentUser == null) {
+        return;
+      }
+      if (auth.isDemoMode) {
+        context.go('/home');
+        return;
+      }
       final profile = await ref.read(wardrobeRepositoryProvider).getProfile();
       if (!mounted) return;
       context.go(profile.name.trim().isEmpty ? '/onboarding' : '/home');

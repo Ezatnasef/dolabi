@@ -22,7 +22,8 @@ The active Flutter application is `application/dolabi_app`. The historical backu
 | Web browser runtime | PASS | Chrome real-browser desktop/mobile smoke test passed for auth guest entry, onboarding, profile setup, image selection, manual tagging, save, search, favorite, details, edit, and category filtering. Reload produced no console, page, or failed-request errors. |
 | Emulator installation and launch | PASS | A dedicated API 37 AVD launched the app to Sign in and guest Home; primary Pixel AVD was not used. |
 | Live database and account tests | BLOCKED | The only authenticated project is inactive. Project creation returned `Forbidden`; Docker is absent; PostgreSQL fallback download was denied HTTP 403. |
-| CatVTON fresh inference | BLOCKED | Kaggle T4 session and synthetic inputs were verified, but no fresh result or output hash was produced. |
+| CatVTON fresh inference | BLOCKED | The open authenticated Kaggle browser session was used, a T4 session and synthetic inputs were verified, but no fresh result or output hash was produced. |
+| Local demo two-user fallback | PASS | Development-only demo accounts were implemented and tested in Flutter and a real browser. Web persistence survives refresh and User B cannot see User A's item. This is not Supabase RLS. |
 
 ## APK artifact
 

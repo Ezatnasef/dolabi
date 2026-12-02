@@ -6,6 +6,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import 'core/services/auth_service.dart';
+
 import 'core/l10n/generated/app_localizations.dart';
 import 'core/services/account_local_data_cleaner.dart';
 import 'core/services/reminder_service.dart';
@@ -37,7 +39,22 @@ Future<void> main() async {
   try {
     final preferences = await SharedPreferences.getInstance();
     await retryPendingAccountLocalCleanups(preferences);
-    runApp(AccountScopedApp(client: supabaseClient, preferences: preferences));
+    final demoSession =
+        supabaseClient == null &&
+            (kDebugMode ||
+                const bool.fromEnvironment(
+                  'DOLABI_DEMO_MODE',
+                  defaultValue: false,
+                ))
+        ? await DemoAuthSession.load(preferences)
+        : null;
+    runApp(
+      AccountScopedApp(
+        client: supabaseClient,
+        preferences: preferences,
+        demoSession: demoSession,
+      ),
+    );
   } catch (error) {
     runApp(BootstrapErrorApp(error: error));
   }
@@ -47,11 +64,13 @@ class AccountScopedApp extends StatefulWidget {
   const AccountScopedApp({
     required this.client,
     required this.preferences,
+    required this.demoSession,
     super.key,
   });
 
   final SupabaseClient? client;
   final SharedPreferences preferences;
+  final DemoAuthSession? demoSession;
 
   @override
   State<AccountScopedApp> createState() => _AccountScopedAppState();
@@ -71,6 +90,10 @@ class _AccountScopedAppState extends State<AccountScopedApp> {
   void initState() {
     super.initState();
     final client = widget.client;
+    final demoSession = widget.demoSession;
+    demoSession?.changes.listen(
+      (_) => unawaited(_activateAccount(demoSession.currentUser?.id)),
+    );
     if (client != null) {
       _authSubscription = client.auth.onAuthStateChange.listen(
         (state) => unawaited(_activateAccount(state.session?.user.id)),
@@ -80,7 +103,11 @@ class _AccountScopedAppState extends State<AccountScopedApp> {
         },
       );
     }
-    unawaited(_activateAccount(client?.auth.currentUser?.id));
+    unawaited(
+      _activateAccount(
+        client?.auth.currentUser?.id ?? demoSession?.currentUser?.id,
+      ),
+    );
   }
 
   Future<void> _reconcileLaundryNotifications(
@@ -204,7 +231,10 @@ class _AccountScopedAppState extends State<AccountScopedApp> {
     if (existing != null) return existing;
 
     final repository = kIsWeb
-        ? MemoryWardrobeRepository()
+        ? DemoPersistentWebRepository(
+            preferences: widget.preferences,
+            accountId: key,
+          )
         : await SqliteWardrobeRepository.openForAccount(accountId);
     _localRepositories[key] = repository;
     return repository;
@@ -261,6 +291,7 @@ class _AccountScopedAppState extends State<AccountScopedApp> {
       key: ValueKey(scope.accountId ?? 'guest'),
       overrides: [
         supabaseClientProvider.overrideWithValue(widget.client),
+        demoAuthSessionProvider.overrideWithValue(widget.demoSession),
         sharedPreferencesProvider.overrideWithValue(widget.preferences),
         accountIdProvider.overrideWithValue(scope.accountId),
         wardrobeRepositoryProvider.overrideWithValue(scope.repository),
