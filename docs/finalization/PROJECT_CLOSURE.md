@@ -74,4 +74,8 @@ Date: 2026-12-02
 
 ## Git closure
 
-The source and report changes in this closure remain uncommitted until the final review and secret scan complete. Private files and `.vscode/settings.json` must remain excluded.
+The verified source and report changes were committed and pushed.
+
+- Closure commit: `a01ab1fc3cb12bcd6474af863dafa19bff47b324`
+- Local HEAD and remote `origin/cleanup/autonomous-20261130` match.
+- Private files under `testing/` and `.vscode/settings.json` remain untracked and excluded.
