@@ -14,7 +14,6 @@ class UnconfiguredTryOnService implements TryOnService {
   bool get isAvailable => false;
 
   @override
-  @override
   Future<String?> generatePreview({
     required String personImage,
     required List<ClothingItem> items,

@@ -1,0 +1,87 @@
+{
+  "component": "outfit_recommendation",
+  "audit_date": "2026-12-02",
+  "production_implementation": "Rule-Based Engine; not a trained ML model",
+  "has_ml_training_dataset": false,
+  "has_real_user_interaction_dataset": false,
+  "has_human_relevance_labels": false,
+  "datasets": [
+    {
+      "name": "Dolabi recommendation human-review candidate CSV",
+      "category": "TRIED BUT NOT USED",
+      "source_url": null,
+      "version": "Project-generated fixture; version/date not recorded",
+      "downloaded": false,
+      "local_path": "ai/datasets/recommendation/evaluation/DOLABI_RECOMMENDATION_HUMAN_REVIEW.csv",
+      "sample_count": 42,
+      "scenario_count": 11,
+      "candidate_counts": {
+        "production_rule_based": 14,
+        "experimental_candidate_generator": 28
+      },
+      "labels": "0 human relevance labels; 0 human notes",
+      "license": "Internal synthetic review fixture; not an external dataset",
+      "preprocessing": "Review-candidate export; no human-label preprocessing or ML feature pipeline evidenced",
+      "model_and_notebook": "Rule-based implementation and audit notebook; not used to train a model or assert ranking quality",
+      "split": null,
+      "evidence": [
+        "ai/deliverables/02_outfit_recommendation/dataset/recommendation_dataset_manifest.json",
+        "ai/datasets/recommendation/evaluation/DOLABI_RECOMMENDATION_HUMAN_REVIEW.csv",
+        "ai/deliverables/02_outfit_recommendation/README.md"
+      ],
+      "sha256": "1982c8be951c3aab84857809f64c8506026bf998538c7127e0e3321b2124e3f7"
+    },
+    {
+      "name": "Polyvore Outfits",
+      "category": "PROPOSED – NEVER USED",
+      "source_url": "https://github.com/xthan/polyvore-dataset",
+      "version": null,
+      "downloaded": false,
+      "local_path": null,
+      "sample_count": null,
+      "labels": null,
+      "license": "Repository lists Apache-2.0; dataset/image rights and terms need separate review",
+      "preprocessing": "None found",
+      "model_and_notebook": null,
+      "split": null,
+      "evidence": [
+        "No local data, manifest, or run record found; source URL not recorded in repository"
+      ]
+    },
+    {
+      "name": "Maryland Polyvore",
+      "category": "PROPOSED – NEVER USED",
+      "source_url": "https://github.com/hrsma2i/dataset-MarylandPolyvore",
+      "version": null,
+      "downloaded": false,
+      "local_path": null,
+      "sample_count": null,
+      "labels": null,
+      "license": "Not verified",
+      "preprocessing": "None found",
+      "model_and_notebook": null,
+      "split": null,
+      "evidence": [
+        "No local data, manifest, or run record found; source URL not recorded in repository"
+      ]
+    },
+    {
+      "name": "FashionRec",
+      "category": "PROPOSED – NEVER USED",
+      "source_url": null,
+      "version": null,
+      "downloaded": false,
+      "local_path": null,
+      "sample_count": null,
+      "labels": null,
+      "license": "Not verified",
+      "preprocessing": "None found",
+      "model_and_notebook": null,
+      "split": null,
+      "evidence": [
+        "No local data, manifest, or run record found; source URL not recorded in repository"
+      ]
+    }
+  ],
+  "split_note": "No Train/Validation/Test split exists because no recommendation ML model is trained in the project."
+}

@@ -6,4 +6,4 @@ NDCG@K,N/A,N/A,NOT CALCULABLE,Human relevance labels missing
 MAP@K,N/A,N/A,NOT CALCULABLE,No human ground truth
 Hit Rate@K,N/A,N/A,NOT CALCULABLE,No human ground truth
 MRR,N/A,N/A,NOT CALCULABLE,No human ground truth
-Regression validity,N/A,PASS: focused suite run,NOT RUN in final package test,A separate Flutter test run passed 67 focused tests.
+Regression validity,N/A,PASS: focused suite run,NOT RUN in final package test,A separate Flutter test run passed 66 focused tests.

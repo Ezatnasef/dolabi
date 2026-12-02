@@ -1,11 +1,17 @@
 # CatVTON dataset status
 
-No training dataset or synthetic person/garment/mask dataset is included.
-The notebook expects a user-selected person image, garment image and
-manually reviewed black-and-white mask.
+No broad training dataset is included. The notebook is pretrained and does
+not require a training dataset.
 
-Local QA media exist elsewhere in the repository, but the currently located
-files do not match the hashes in the historical Kaggle evidence, and their
-provenance/license could not be verified. They are excluded and must not be
-used to claim that a fresh inference was run. See the component README for
-execution-status caveats and the mask convention.
+An existing local synthetic QA case is included at `qa_case/`:
+
+| File | Role | Dimensions | White/black convention |
+|---|---|---:|---|
+| `person.png` | Synthetic person | 960 x 1242 | Person image |
+| `garment.png` | Upper-garment example | 960 x 720 | Garment image |
+| `manual_mask.png` | Replacement mask | 960 x 1242 | Only 0/255 pixels |
+
+These files are not the original historical fingerprint set named in the
+older CatVTON report. Their provenance is not sufficient to claim a fresh
+Kaggle run. They are packaged only as a documented local QA case and must not
+be described as inference proof.

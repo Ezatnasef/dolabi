@@ -1,0 +1,51 @@
+# Dolabi Setup and Testing Guide
+
+## Flutter app
+
+Use the active app directory:
+
+```powershell
+Set-Location F:\Projects\Dolabi\application\dolabi_app
+flutter pub get
+flutter analyze
+flutter test
+flutter build apk --debug
+flutter build web
+```
+
+The debug APK is written to:
+
+```text
+build/app/outputs/flutter-apk/app-debug.apk
+```
+
+The web build completes, but its Wasm dry run warns that the TFLite FFI dependency is not WebAssembly-compatible. This does not prevent the standard web build; browser runtime behavior was not verified.
+
+Without Supabase compile-time values, the app uses its local/demo data path. To configure a separate test backend, provide only a staging URL and publishable/anon key at launch:
+
+```powershell
+flutter run --dart-define=SUPABASE_URL=<staging-url> --dart-define=SUPABASE_PUBLISHABLE_KEY=<staging-publishable-key>
+```
+
+Never put a Supabase service-role key in Flutter code, command history, reports, or client configuration. No real staging values are included in this repository.
+
+## Python CatVTON worker tests
+
+```powershell
+Set-Location F:\Projects\Dolabi\backend\python_workers\catvton_worker
+python -m pytest tests -q
+```
+
+The notebook contract tests use the canonical app copy at `application/dolabi_app/ml/virtual_try_on/catvton/kaggle/catvton_kaggle.ipynb`.
+
+## Android emulator
+
+Use a dedicated QA AVD, not the user's primary Pixel AVD. A smoke test on `Dolabi_Demo_Clean_37` (API 37) reached Sign in and guest Home, and opened Closet, Add Item, Outfits, Profile, and Try-On screens. Screenshots are in `docs/finalization/screenshots/`. This verifies app startup and navigation only; it does not verify account auth, CRUD, classifier inference, or CatVTON. A transient launcher ANR occurred on cold boot, but the app became responsive after dismissal.
+
+## Supabase
+
+Only run migrations and the SQL RLS tests against an isolated development/staging project. The local `supabase.env.example.json` contains placeholders. The RLS pgTAP suite is `supabase/tests/try_on_jobs_rls.test.sql`; it has not been executed because the Supabase CLI and Docker are unavailable in this environment.
+
+## CatVTON
+
+The current integration is a manual Kaggle workflow. Use the pinned revisions in the Kaggle notebook, inspect the mask before inference, and do not treat historical/illustrative images as fresh inference evidence. The test image inputs are local and excluded from Git.

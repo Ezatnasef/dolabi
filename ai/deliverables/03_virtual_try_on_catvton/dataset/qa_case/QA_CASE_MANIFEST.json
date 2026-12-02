@@ -1,0 +1,33 @@
+{
+  "status": "PRESENT - local synthetic QA case; NOT VERIFIED as historical Kaggle input",
+  "person": {
+    "filename": "person.png",
+    "width": 960,
+    "height": 1242,
+    "sha256": "42fcba918f5ed51d3b73132ee8784e8f37c18c44b30860f570cc9ab275ccb993"
+  },
+  "garment": {
+    "filename": "garment.png",
+    "width": 960,
+    "height": 720,
+    "sha256": "c2fe0eab303900e5a58a2041132196669d083b82bfd6089443d6565de5263e8c"
+  },
+  "mask": {
+    "filename": "manual_mask.png",
+    "width": 960,
+    "height": 1242,
+    "allowed_luma_values": [
+      0,
+      255
+    ],
+    "white_meaning": "replace clothing region",
+    "black_meaning": "preserve region",
+    "sha256": "005ead47e3f4be439d4650fb1ce76fa052617db4e361c618ec83e91a0b196a56"
+  },
+  "historical_report_fingerprints": {
+    "person.png": "f3839b80aed4234dcea12e0aaba82e27ca0476dcda619e8c28fcb0671561e4ad",
+    "garment.png": "9605283506301a57420f198a588e36dcc53f0ce8e9d11887fdc8b223c64517f6",
+    "manual_mask.png": "3c1c112bcdd234c1c6b17325440eec6211cad206a189252569f22cb47c6dedd3"
+  },
+  "fresh_inference_status": "NOT VERIFIED"
+}

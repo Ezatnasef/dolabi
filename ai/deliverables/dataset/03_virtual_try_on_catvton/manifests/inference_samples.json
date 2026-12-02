@@ -1,0 +1,79 @@
+{
+  "component": "catvton",
+  "training_dataset": null,
+  "sample_sets": [
+    {
+      "name": "Dolabi input and mask QA case",
+      "status": "INFERENCE / BENCHMARK ONLY",
+      "input_count": 1,
+      "local_path": "ai/deliverables/03_virtual_try_on_catvton/dataset/qa_case/",
+      "manifest": "ai/deliverables/03_virtual_try_on_catvton/dataset/qa_case/QA_CASE_MANIFEST.json",
+      "inference_executed": "NOT VERIFIED",
+      "quality_evaluation": "NOT APPLICABLE; no validated ground truth"
+    },
+    {
+      "name": "Historical Kaggle result batch",
+      "status": "INFERENCE / BENCHMARK ONLY",
+      "reported_cases": 10,
+      "reported_successes": 10,
+      "reported_mean_seconds": 121.011,
+      "reported_peak_allocated_gib": 4.14,
+      "reported_peak_reserved_gib": 5.64,
+      "report": "ai/catvton/outputs/2026-11-29-results/catvton_report.csv",
+      "output_directory": "ai/catvton/outputs/2026-11-29-results/",
+      "output_files": [
+        {
+          "path": "ai/catvton/outputs/2026-11-29-results/tryon_01.png",
+          "bytes": 720749,
+          "sha256": "b9dba3a4cc71e7d138607d62d0c19cddbb22d2955c86b7409fbe70ba38dbb8d6"
+        },
+        {
+          "path": "ai/catvton/outputs/2026-11-29-results/tryon_02.png",
+          "bytes": 694077,
+          "sha256": "37ae134a1a43db9564a4965b322d221d17fe7e10a6b459faee71e75836a84984"
+        },
+        {
+          "path": "ai/catvton/outputs/2026-11-29-results/tryon_03.png",
+          "bytes": 691607,
+          "sha256": "36368f87c7267686051d76ab0f28971d11067c85412e9730c0a829adaf8ba26b"
+        },
+        {
+          "path": "ai/catvton/outputs/2026-11-29-results/tryon_04.png",
+          "bytes": 701165,
+          "sha256": "1cdb141d0e6ce7f43a3d76b43b9604c80dcaa48c372eca49b6278a7aa4535784"
+        },
+        {
+          "path": "ai/catvton/outputs/2026-11-29-results/tryon_05.png",
+          "bytes": 738327,
+          "sha256": "53792242e1aea582500266296d765a1ad627f5bc9179297efd711c2e95e44eb8"
+        },
+        {
+          "path": "ai/catvton/outputs/2026-11-29-results/tryon_06.png",
+          "bytes": 743771,
+          "sha256": "a4ef6950d52d8ee7f76bdea39fbd063b0544a15772f215b05461bf8745f85101"
+        },
+        {
+          "path": "ai/catvton/outputs/2026-11-29-results/tryon_07.png",
+          "bytes": 694023,
+          "sha256": "2a75eff11176639ef0a4ee3ebedae874464e032d046699813960a993fc097058"
+        },
+        {
+          "path": "ai/catvton/outputs/2026-11-29-results/tryon_08.png",
+          "bytes": 769374,
+          "sha256": "884b5267baaf4e979dae9fb9c458f4ad19bffbb86744667a3cd8b806255e5331"
+        },
+        {
+          "path": "ai/catvton/outputs/2026-11-29-results/tryon_09.png",
+          "bytes": 701375,
+          "sha256": "c7bf788ab394ebe5f933fcd903fef32f90787cf7fdd6123ef0e6a61582f70b98"
+        },
+        {
+          "path": "ai/catvton/outputs/2026-11-29-results/tryon_10.png",
+          "bytes": 695837,
+          "sha256": "6442aaa87b30985d7a55489972b1a69c432f6c5ee88969111fe163390864f25c"
+        }
+      ],
+      "qualification": "Hashes and output files are locally present; these facts do not prove the historical Kaggle run or inputs."
+    }
+  ]
+}

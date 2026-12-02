@@ -1,0 +1,161 @@
+{
+  "component": "clothing_classification",
+  "audit_date": "2026-12-02",
+  "datasets": [
+    {
+      "name": "Fashion Product Images Small (Clothing Dataset Small) prepared subset",
+      "category": "USED IN TEST",
+      "source_url": "https://www.kaggle.com/datasets/paramaggarwal/fashion-product-images-small",
+      "version": "No immutable revision recorded; public metadata checked 2026-12-01",
+      "downloaded": "Prepared image files are present; download date and acquisition log not recorded",
+      "local_path": "ai/datasets/classification/splits/",
+      "sample_count": 3781,
+      "split_counts": {
+        "train": 3068,
+        "validation": 341,
+        "test": 372
+      },
+      "source_labels": [
+        "dress",
+        "hat",
+        "longsleeve",
+        "outwear",
+        "pants",
+        "shirt",
+        "shoes",
+        "shorts",
+        "skirt",
+        "t-shirt"
+      ],
+      "app_label_mapping": {
+        "dress": "dresses",
+        "hat": "accessories",
+        "longsleeve": "tops",
+        "outwear": "outerwear",
+        "pants": "bottoms",
+        "shirt": "tops",
+        "shoes": "shoes",
+        "shorts": "bottoms",
+        "skirt": "bottoms",
+        "t-shirt": "tops"
+      },
+      "license": "Kaggle public metadata reported MIT; attribution to Param Aggarwal required; verify terms before redistribution",
+      "preprocessing": "Source labels mapped to six app labels. Existing augmentation manifest records training-only image transforms; exact EfficientNet preprocessing is not recorded.",
+      "model_and_notebook": "Production result is documented in model/validation-report.json. EfficientNet-B0 TFLite evaluation is documented in docs/final_reports/CLASSIFIER_FINAL_VALIDATION.md. The original EfficientNet training notebook and candidate model artifact were not found.",
+      "evidence": [
+        "ai/datasets/manifests/official_app_label_mapping.json",
+        "ai/deliverables/01_clothing_classification/dataset/classification_dataset_manifest.json",
+        "ai/deliverables/01_clothing_classification/manifests/split_counts.csv",
+        "ai/deliverables/01_clothing_classification/model/validation-report.json",
+        "docs/final_reports/CLASSIFIER_FINAL_VALIDATION.md"
+      ],
+      "qualification": "The report identifies a 341-image candidate test cohort whose files match the source validation cohort. This does not verify the candidate training split."
+    },
+    {
+      "name": "Fashion Product Images Small training-only augmentation outputs",
+      "category": "NOT VERIFIED",
+      "source_url": "Derived from https://www.kaggle.com/datasets/paramaggarwal/fashion-product-images-small",
+      "version": "seed 42 augmentation artifact",
+      "downloaded": "Generated locally",
+      "local_path": "ai/datasets/classification/augmented/train_seed_42/",
+      "sample_count": 3068,
+      "split_counts": {
+        "train": 3068,
+        "validation": 0,
+        "test": 0
+      },
+      "labels": "Six app labels; counts documented in ai/datasets/DATASET_QUALITY_REPORT.md",
+      "license": "Inherits source dataset terms; no independent redistribution rights asserted",
+      "preprocessing": "One deterministic training augmentation output per source training image; per-image source/output hashes and seeds are recorded.",
+      "model_and_notebook": "No evidence found tying this generated set to the production model or the 92.38% EfficientNet run.",
+      "evidence": [
+        "ai/datasets/classification/augmented/train_seed_42/augmentation_manifest.json",
+        "ai/datasets/AUGMENTATION_CONFIG.md",
+        "ai/datasets/DATASET_QUALITY_REPORT.md"
+      ]
+    },
+    {
+      "name": "Fashion Product Images Dataset (Full)",
+      "category": "PROPOSED – NEVER USED",
+      "source_url": "https://www.kaggle.com/datasets/paramaggarwal/fashion-product-images-dataset",
+      "version": "Not recorded",
+      "downloaded": false,
+      "local_path": null,
+      "sample_count": null,
+      "labels": null,
+      "license": "Not verified",
+      "preprocessing": "None found",
+      "model_and_notebook": null,
+      "evidence": [
+        "ai/datasets/DATASET_SOURCE_LINKS.md"
+      ]
+    },
+    {
+      "name": "DeepFashion",
+      "category": "PROPOSED – NEVER USED",
+      "source_url": "http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html",
+      "version": "Not recorded",
+      "downloaded": false,
+      "local_path": null,
+      "sample_count": null,
+      "labels": null,
+      "license": "Not verified",
+      "preprocessing": "None found",
+      "model_and_notebook": null,
+      "evidence": [
+        "No local data, manifest, or execution evidence found"
+      ]
+    },
+    {
+      "name": "DeepFashion2",
+      "category": "PROPOSED – NEVER USED",
+      "source_url": "https://github.com/switchablenorms/DeepFashion2",
+      "version": "Not recorded",
+      "downloaded": false,
+      "local_path": null,
+      "sample_count": null,
+      "labels": null,
+      "license": "Source-specific terms/restrictions require review",
+      "preprocessing": "None found",
+      "model_and_notebook": null,
+      "evidence": [
+        "ai/datasets/DATASET_SOURCE_LINKS.md"
+      ]
+    },
+    {
+      "name": "Fashion-MNIST",
+      "category": "PROPOSED – NEVER USED",
+      "source_url": "https://github.com/zalandoresearch/fashion-mnist",
+      "version": "Not recorded",
+      "downloaded": false,
+      "local_path": null,
+      "sample_count": null,
+      "labels": null,
+      "license": "Repository indicates MIT; no Dolabi use evidence",
+      "preprocessing": "None found",
+      "model_and_notebook": null,
+      "evidence": [
+        "ai/datasets/DATASET_SOURCE_LINKS.md"
+      ]
+    },
+    {
+      "name": "Clothing Dataset Full (name supplied in task; no distinct source identity found)",
+      "category": "NOT VERIFIED",
+      "source_url": null,
+      "version": null,
+      "downloaded": false,
+      "local_path": null,
+      "sample_count": null,
+      "labels": null,
+      "license": "Unknown",
+      "preprocessing": "None found",
+      "model_and_notebook": null,
+      "evidence": [
+        "No distinct source or artifact identified in repository search"
+      ]
+    }
+  ],
+  "source_split_manifest": "ai/datasets/manifests/official_app_label_mapping.json",
+  "split_count_manifest": "ai/deliverables/dataset/01_clothing_classification/manifests/split_counts.csv",
+  "training_usage_note": "Prepared train files and augmentation are present, but no original training run log establishes which model consumed them."
+}

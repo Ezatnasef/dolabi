@@ -12,6 +12,8 @@ Status definitions are used exactly as required: **PRESENT**, **CREATED**,
 | Model semantic version | **NOT VERIFIED** | No semantic version or release tag is recorded in model metadata. The checksum identifies the exact file. |
 | Original training notebook | **MISSING** | No classification training notebook was found in the repository notebook locations. |
 | Reproducibility/evaluation notebook | **CREATED** | `notebook/clothing_classifier_evaluation.ipynb`; explicitly not a historical training notebook. |
+| EfficientNet-B0 92.38% notebook | **CREATED — REPRODUCIBILITY** | `notebook/Dolabi_EfficientNetB0_92_38_Experiment.ipynb`; the original was not found. It documents the source-reported 315/341 (92.38%) result, but does not claim independent reproduction. |
+| Dataset evidence package | **CREATED** | `dataset/` contains the master report, component reports, split counts and machine-readable inventories. The EfficientNet experiment's original train/validation split remains NOT VERIFIED. |
 | Production holdout report | **PRESENT** | 341 images, 289 correct, 84.75%; report and labels are copied. |
 | Original classification images | **LINK ONLY** | The 3,781 prepared files remain in `ai/datasets/classification/splits/`; they are not duplicated in the package. Kaggle source and license metadata are documented. |
 | Per-image split/hash manifest | **PRESENT** | Manifest lists 3,781 file paths, source/app labels, split, byte sizes and SHA-256 values. |
@@ -29,7 +31,7 @@ Status definitions are used exactly as required: **PRESENT**, **CREATED**,
 | Reproducibility/audit notebook | **CREATED** | `notebook/outfit_recommendation_rules_audit.ipynb`; not a historical training notebook. It has separate rule-evaluation sections, not fake Train/Validation/Test model splits. |
 | Review-candidate dataset | **PRESENT** | 42 synthetic candidates across 11 scenarios: 14 production and 28 experimental rows. |
 | Human relevance labels | **MISSING** | Zero populated 0–3 labels and zero human notes; no valid P@K, R@K or NDCG@K can be reported. |
-| Evaluation report and regression tests | **PRESENT** | Existing report and six focused test files are copied; 67 focused tests passed in this packaging verification. |
+| Evaluation report and regression tests | **PRESENT** | Existing report and six focused test files are copied; 66 focused tests passed in this packaging verification. |
 | Report-referenced ranking evaluator script | **MISSING** | The report mentions `evaluate_recommendation_review.py`, but the script was not found in the current repository. |
 
 ## 03 — Virtual Try-On (CatVTON)
@@ -39,7 +41,7 @@ Status definitions are used exactly as required: **PRESENT**, **CREATED**,
 | Canonical CatVTON Kaggle notebook | **PRESENT** | Copied without saved outputs; exact requested code, weight, base and VAE revisions were verified in notebook cells. |
 | Flutter manual package workflow | **PRESENT** | Image/mask validation and ZIP creation source are copied. The workflow accepts upper-body tops. |
 | CatVTON and base/VAE weights | **LINK ONLY** | No local model weights were found or copied. Exact repositories, revisions, subfolder and license notes are listed in `model/catvton_model_references.md`. |
-| Person/garment/mask QA dataset | **NOT VERIFIED** | Local media exist elsewhere but their provenance and correspondence to historical evidence are uncertain; no images or ZIP are included. |
+| Person/garment/mask QA dataset | **PRESENT** | `dataset/qa_case/` contains local person, garment and mask files with SHA-256 and dimensions; they are explicitly not verified as the historical Kaggle input set. |
 | Genuine CatVTON inference result | **NOT VERIFIED** | Historical reports conflict; the latest reported PASS was user-supplied, and later validation found the original inputs missing. |
 | Fresh output verified for this package | **NOT VERIFIED** | No fresh CatVTON output was generated or independently verified. |
 | Human-mask convention | **PRESENT** | White means replace clothing; black means preserve the person/background. |
@@ -54,12 +56,17 @@ Status definitions are used exactly as required: **PRESENT**, **CREATED**,
   3,068/341/372; every referenced local image was present when hashed.
 - The recommendation review manifest has 42 rows, 11 scenarios, 14
   production rows, 28 experimental rows, and no human labels.
-- All three notebooks parse as nbformat 4. All Python code cells parse; no
-  notebook contains saved execution outputs. The two created notebooks are
-  explicitly labeled as new reproducibility/audit notebooks.
+- All four notebooks in the component deliverables parse as nbformat 4; all
+  code cells parse. The four code cells in the new EfficientNet-B0
+  reproducibility notebook execute against the source dataset manifests.
+  The original EfficientNet training notebook remains missing; the new
+  notebook is explicitly labeled as a reconstruction.
+- The dataset-package audit notes one pre-existing `.ipynb`-named plain
+  Python source file under the CatVTON historical outputs directory; it is
+  not valid notebook JSON and was not modified.
 - Presentation-ready illustrative sections are included and explicitly marked
   **Illustrative Results – Simulated for Academic Presentation**.
-- Focused recommendation regression suites passed: 67 tests across
+- Focused recommendation regression suites passed: 66 tests across
   recommender, history, candidate generation, scoring, eligibility and
   review export.
 - Markdown links in the deliverable READMEs and copied recommendation report

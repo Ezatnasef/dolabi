@@ -1,0 +1,37 @@
+# Dolabi CatVTON E2E Report
+
+Date: 2026-12-02
+
+## End-to-end status
+
+| Check | Status | Result |
+|---|---|---|
+| CatVTON source revision recorded | PASS | `24a6952918a8c6168b89ae32ad61e7e447e3987b`. |
+| CatVTON weights revision recorded | PASS | `2969fcf85fe62f2036605716f0b56f0b81d01d79`, subfolder `mix-48k-1024/attention`. |
+| Approved VAE revision recorded | PASS | `31f26fdeee1355a5c34592e401dd41e45d25a493`. |
+| Fresh inference in this execution | NOT TESTED | No Kaggle session/GPU inference was run. |
+| Result image visually verified | NOT TESTED | No new result was produced. |
+| Try-On UI launch on Android | PASS | The information screen opened on API 37 and states that Kaggle processing happens outside Dolabi. |
+| Flutter submit/receive/save/reopen flow | NOT TESTED | No person/garment input was submitted, no CatVTON request or result was produced, and no save/reopen was performed. |
+
+The actual Try-On UI screenshot is [api37-try-on.png](./screenshots/api37-try-on.png). It is evidence of screen navigation only, not CatVTON inference.
+
+## Local input validation
+
+The ignored local QA case contains:
+
+| File | Dimensions | SHA-256 |
+|---|---:|---|
+| `person.png` | 960 × 1242 | `42fcba918f5ed51d3b73132ee8784e8f37c18c44b30860f570cc9ab275ccb993` |
+| `garment.png` | 960 × 720 | `c2fe0eab303900e5a58a2041132196669d083b82bfd6089443d6565de5263e8c` |
+| `manual_mask.png` | 960 × 1242 | `005ead47e3f4be439d4650fb1ce76fa052617db4e361c618ec83e91a0b196a56` |
+
+The mask is grayscale and contains only 0 and 255 values; its dimensions match the person image. The files are local test inputs, not evidence that inference ran, and their PNGs are excluded from Git.
+
+## Runtime/dependency boundary
+
+The integration remains a user-initiated Kaggle workflow. The notebook uses the pinned CatVTON, model, base, and VAE revisions documented in the deliverable. It does not bundle model weights or claim a hosted inference service. Kaggle GPU availability and internet access are external requirements; paid GPUs/APIs are not used.
+
+## Evidence limitations
+
+No historical output, simulated metrics, or old screenshot is treated as a fresh inference result. A new Kaggle run, runtime logs, result image review, and app save/reopen verification are required before marking the CatVTON E2E as `PASS`.

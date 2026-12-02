@@ -1,4 +1,4 @@
-import '../../shared/models/models.dart';
+import '../../../../application/dolabi_app/lib/shared/models/models.dart';
 
 abstract interface class TryOnService {
   bool get isAvailable;
@@ -13,7 +13,6 @@ class UnconfiguredTryOnService implements TryOnService {
   @override
   bool get isAvailable => false;
 
-  @override
   @override
   Future<String?> generatePreview({
     required String personImage,

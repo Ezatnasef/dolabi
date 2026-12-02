@@ -1,0 +1,47 @@
+# Dolabi Final Execution Checklist
+
+Last verified: 2026-12-02
+
+## Verified state
+
+| Area | Status | Evidence |
+|---|---|---|
+| Active Flutter project | PASS | `application/dolabi_app` is the project under development; the baseline backup was not edited. |
+| Reported CatVTON Dart import | PASS | Direct `dart analyze` of the previously failing `try_on_service.dart` reports no issues. |
+| Workspace Problems panel | PASS | Current workspace diagnostics report no errors. |
+| Flutter dependencies | PASS | `flutter pub get` completed successfully. |
+| Flutter static analysis | PASS | `flutter analyze` reports no issues in the active app. |
+| Flutter tests | PASS | 163 passed; 1 skipped. |
+| CatVTON worker Python tests | PASS | 27 passed after correcting the notebook fixture path. |
+| Android debug build | PASS | Debug APK built at `application/dolabi_app/build/app/outputs/flutter-apk/app-debug.apk`. |
+| Flutter web build | PASS | `flutter build web` completed; the optional Wasm dry run reported the `tflite_flutter` dependency's `dart:ffi` incompatibility. |
+| Android install and app launch | PASS | The exact debug APK was installed on the isolated API 37 AVD; installed APK SHA-256 matches the build. Sign-in and guest Home opened; see `screenshots/`. |
+| Supabase live environment | BLOCKED | Only placeholder URL/key values are present; Docker and Supabase CLI are unavailable. |
+| Two-account authentication and RLS isolation | NOT TESTED | No test project or credentials were available; no accounts were created. |
+| Clothing classifier asset | PASS | Model exists; SHA-256 is recorded in the QA report. |
+| Clothing classifier inference | NOT TESTED | A fresh runtime inference was not executed. |
+| Recommendation behavior | PASS | Flutter unit/widget suite passes; behavior is rule-based, not claimed as ML. |
+| CatVTON input files | PASS | Local QA files have matching person/mask dimensions and a binary mask; images remain local. |
+| Fresh CatVTON inference and save/restore E2E | NOT TESTED | No new Kaggle/GPU inference was run; historical or illustrative output is not counted. |
+| GitHub delivery | NOT TESTED | Changes have not yet been committed or pushed. |
+
+## Completed changes
+
+- Corrected the import in `ai/deliverables/03_virtual_try_on_catvton/model/try_on_service.dart` so `ClothingItem` resolves from the active Flutter app.
+- Removed duplicate `@override` annotations from both copied and active try-on service files.
+- Corrected the CatVTON worker test's notebook path to the actual app notebook; the full worker test directory now passes.
+- Added a `.gitignore` rule for local CatVTON QA PNG inputs so personal/test images are not committed.
+- Booted the separate API 37 AVD and captured actual Login, guest Home, Closet, Add Item, Outfits, Profile, and Try-On screens. Navigation was responsive and no app-level fatal or ANR appeared in the inspected logs.
+
+## Outstanding blockers
+
+1. Supabase CRUD, authentication, and live RLS checks require a separate staging project or a working local Supabase stack.
+2. CatVTON inference requires a Kaggle session with the pinned model revisions and available free GPU.
+3. Full device CRUD, image-picker/camera, language/theme, and account flows were not exercised; only app startup and screen navigation were verified.
+4. GitHub commit/push is pending final review of all accumulated workspace changes and secret/private-file exclusions.
+
+## Next steps
+
+- Finish the local diff and secrets/private-file review, then commit and push the verified changes.
+- Keep live Supabase account/RLS checks and CatVTON inference marked `NOT TESTED` unless run against their required environments.
+- Do not treat screen navigation or demo recommendations as proof of backend CRUD, classifier inference, or CatVTON execution.

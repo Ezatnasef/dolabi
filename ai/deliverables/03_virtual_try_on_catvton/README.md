@@ -40,11 +40,10 @@ licenses do not imply unrestricted commercial use.
 No labeled or paired CatVTON training dataset is packaged. The canonical
 notebook uses user-provided person, garment and binary mask inputs.
 
-Some local QA images and a ZIP exist elsewhere in the repository, but their
-provenance and relationship to the historical Kaggle run are not verified;
-reported historical input hashes do not match the currently located files.
-They are deliberately excluded. No old or mock image is represented as proof
-of CatVTON inference.
+`dataset/qa_case/` contains a local person, garment and binary mask QA case
+with verified file hashes and dimensions. It is not the historical fingerprint
+set named in the old report and must not be represented as inference proof.
+No old or mock image is represented as proof of CatVTON inference.
 
 ## 5. Preprocessing and inference workflow
 

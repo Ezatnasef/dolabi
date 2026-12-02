@@ -1,0 +1,116 @@
+{
+  "component": "virtual_try_on_catvton",
+  "audit_date": "2026-12-02",
+  "training_status": "Pretrained model for inference; no Dolabi CatVTON training run or training dataset verified",
+  "datasets": [
+    {
+      "name": "Dolabi synthetic/manual-mask QA case",
+      "category": "INFERENCE / BENCHMARK ONLY",
+      "source_url": null,
+      "version": "DOLABI_CATVTON_QA_20261129 project QA package",
+      "downloaded": "Local input files present; original external provenance not recorded",
+      "local_path": "ai/catvton/inputs/DOLABI_CATVTON_QA_20261129/",
+      "sample_count": 1,
+      "inputs": {
+        "person": {
+          "filename": "person.png",
+          "width": 960,
+          "height": 1242
+        },
+        "garment": {
+          "filename": "garment.png",
+          "width": 960,
+          "height": 720
+        },
+        "mask": {
+          "filename": "manual_mask.png",
+          "width": 960,
+          "height": 1242,
+          "allowed_values": [
+            0,
+            255
+          ],
+          "white": "replace clothing region",
+          "black": "preserve region"
+        }
+      },
+      "labels": "No semantic label set; manual binary mask only",
+      "license": "Person/garment provenance and redistribution rights not verified",
+      "preprocessing": "Manual binary mask; package QA only",
+      "model_and_notebook": "Input package for the pinned CatVTON Kaggle notebook; fresh inference not verified",
+      "split": "No training split; one QA/inference input case",
+      "evidence": [
+        "ai/deliverables/03_virtual_try_on_catvton/dataset/qa_case/QA_CASE_MANIFEST.json",
+        "ai/catvton/inputs/DOLABI_CATVTON_QA_20261129/"
+      ]
+    },
+    {
+      "name": "Historical CatVTON 10-case Kaggle output batch",
+      "category": "INFERENCE / BENCHMARK ONLY",
+      "source_url": null,
+      "version": "Historical report; immutable Kaggle run ID not recorded",
+      "downloaded": "Output files present locally; original input dataset not verified",
+      "local_path": "ai/catvton/outputs/2026-11-29-results/",
+      "sample_count": 10,
+      "reported_successes": 10,
+      "reported_success_rate": 1.0,
+      "reported_mean_seconds": 121.011,
+      "reported_peak_allocated_gib": 4.14,
+      "reported_peak_reserved_gib": 5.64,
+      "labels": "No ground-truth image-quality labels or paired reference scores",
+      "license": "Input/output content rights and source dataset license not verified",
+      "preprocessing": "Not recoverable from the report alone",
+      "model_and_notebook": "Historical CatVTON notebook outputs and CSV report; not a current independent rerun",
+      "split": "Inference/benchmark only; no training split",
+      "evidence": [
+        "ai/catvton/outputs/2026-11-29-results/catvton_report.csv",
+        "ai/catvton/outputs/2026-11-29-results/tryon_01.png",
+        "ai/catvton/outputs/2026-11-29-results/tryon_02.png",
+        "ai/catvton/outputs/2026-11-29-results/tryon_03.png",
+        "ai/catvton/outputs/2026-11-29-results/tryon_04.png",
+        "ai/catvton/outputs/2026-11-29-results/tryon_05.png",
+        "ai/catvton/outputs/2026-11-29-results/tryon_06.png",
+        "ai/catvton/outputs/2026-11-29-results/tryon_07.png",
+        "ai/catvton/outputs/2026-11-29-results/tryon_08.png",
+        "ai/catvton/outputs/2026-11-29-results/tryon_09.png",
+        "ai/catvton/outputs/2026-11-29-results/tryon_10.png"
+      ],
+      "qualification": "Historical CSV-derived metrics; run provenance and input pair mapping are not independently verified."
+    },
+    {
+      "name": "VITON-HD",
+      "category": "PROPOSED – NEVER USED",
+      "source_url": "https://github.com/shadow2496/VITON-HD",
+      "version": null,
+      "downloaded": false,
+      "local_path": null,
+      "sample_count": null,
+      "labels": null,
+      "license": "Not verified",
+      "preprocessing": "None found",
+      "model_and_notebook": null,
+      "split": null,
+      "evidence": [
+        "No local dataset files or Dolabi training/benchmark record found"
+      ]
+    },
+    {
+      "name": "DressCode",
+      "category": "PROPOSED – NEVER USED",
+      "source_url": "https://github.com/aimagelab/dress-code",
+      "version": null,
+      "downloaded": false,
+      "local_path": null,
+      "sample_count": null,
+      "labels": null,
+      "license": "Not verified",
+      "preprocessing": "No local preprocessing data found",
+      "model_and_notebook": "catvton_utils.py references an expected DressCode-1024 path; this does not prove download or use",
+      "split": null,
+      "evidence": [
+        "ai/catvton/inputs/DOLABI_CATVTON_QA_20261129/catvton_utils.py",
+        "No local DressCode data or run record found"
+      ]
+    }
+  ]
+}
