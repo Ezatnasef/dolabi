@@ -60,7 +60,8 @@ Local person/garment/mask QA PNGs are ignored by Git. No Supabase credentials or
 - Repository: https://github.com/Ezatnasef/dolabi
 - Git branch: `cleanup/autonomous-20261130`
 - Final verified Web-QA and fallback commit: `5f7c8abb7cf3eb464008f6716acc2928cb58a1bf`
-- Remote HEAD after push: `5f7c8abb7cf3eb464008f6716acc2928cb58a1bf`
+- Blocker verification commit: `304ad043355c815f293deefe39f982b3c372fbf0`
+- Remote HEAD after blocker push: `304ad043355c815f293deefe39f982b3c372fbf0`
 - Baseline HEAD before final delivery commit: `18e7139e42e55efd98fde10e4d02dc1e494cd326`
 - Delivery commit verified on GitHub: `5aa45c0` (`Complete Dolabi QA and AI delivery`).
 - Earlier local deliverable commits `041a5ca` and `18e7139` were included in the same push.
