@@ -110,14 +110,17 @@ class _NativeTfliteClothingClassifier implements TfliteClothingClassifier {
   }
 
   _Prediction? _bestPrediction(List<double> output, List<String> labels) {
-    if (output.isEmpty || labels.isEmpty) return null;
-    var bestIndex = 0;
-    for (var index = 1; index < output.length; index++) {
-      if (output[index] > output[bestIndex]) bestIndex = index;
-    }
-    if (bestIndex >= labels.length) return null;
+    if (output.isEmpty || output.length != labels.length) return null;
+    const postprocessor = ClothingPostprocessor();
+    final resolved = postprocessor.resolveBottomDressAmbiguity(
+      labels: labels,
+      probabilities: output,
+    );
+    if (resolved == null) return null;
+    final bestIndex = labels.indexOf(resolved);
+    if (bestIndex < 0) return null;
     return _Prediction(
-      label: labels[bestIndex],
+      label: resolved,
       confidence: output[bestIndex].clamp(0, 1),
     );
   }

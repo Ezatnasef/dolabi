@@ -74,3 +74,32 @@ Local person/garment/mask QA PNGs are ignored by Git. No Supabase credentials or
 - Separate Supabase staging credentials or a functioning Supabase local stack.
 - Kaggle dependency/model preparation has not produced a fresh CatVTON result, and no output hash or app integration result exists.
 - Full manual device CRUD and account flows remain unverified.
+
+## Continuation: classifier and current verification
+
+The production TFLite model was run on the user-supplied trousers diagnostics. The visually observed garment is Bottoms, but the model's argmax was Accessories (`0.430294` and `0.409727` for the two recorded inputs); Dresses was not the top output. Both outputs are below the app's `0.65` automatic-tag threshold. The selected Dresses value in the screenshot is therefore not explained by those raw outputs; its selection path was not captured.
+
+The classifier now abstains when Bottoms and Dresses are the two closest outputs within a conservative `0.12` probability margin, preserves the existing resize/preprocessing pending training-pipeline evidence, and has clearer Arabic/English manual-correction guidance. This is a safe low-confidence workflow improvement, **not a verified model-accuracy fix**.
+
+Current code checks:
+
+| Check | Status | Result |
+|---|---|---|
+| Flutter analyze | PASS | Final run after localization generation: no issues found (209.8 seconds). |
+| Focused classifier postprocessor tests | PASS | 4 passed. |
+| Full Flutter tests | PASS | 170 passed, 1 skipped. |
+| CatVTON worker tests | PASS | 27 passed. |
+| Android debug APK rebuild | PASS | `flutter build apk --debug --no-pub` completed. |
+| Final APK | PASS | `build/app/outputs/flutter-apk/app-debug.apk`, 575,929,768 bytes; SHA-256 `C511134C26692307925F8423BFAC9EFEF3212695BDCBBF790AAD2DF9BC123BEC`. Debug-signed. |
+| Android emulator relaunch after rebuild | BLOCKED | The dedicated AVD reported boot complete, but Android Package Manager returned `Can't find service: package`; APK install/launch could not be verified in this continuation. |
+| Fresh CatVTON output and hash | NOT TESTED | No inference result was available to hash. |
+| Hosted free API / local API | BLOCKED | No verified suitable hosted endpoint; the local machine's Quadro M1200 (compute capability 5.0, 4 GiB) fails the worker's Tesla T4 (7.5) requirement. |
+| Kaggle API credential / automation | BLOCKED | User authorized investigating this path, but Kaggle CLI and the local credential file are absent. No secret was requested in chat and no upload was made. |
+
+The existing validation metrics and diagnostic outputs, including their limitations, are detailed in [DOLABI_CLASSIFIER_ERROR_ANALYSIS.md](./DOLABI_CLASSIFIER_ERROR_ANALYSIS.md). API feasibility and the offline/network boundary are detailed in [DOLABI_FREE_VIRTUAL_TRYON_API.md](./DOLABI_FREE_VIRTUAL_TRYON_API.md).
+
+No commit or push was made for this continuation. Local private diagnostic images, `.vscode/settings.json`, and the `testing/` directory remain excluded from delivery.
+
+## Closure freeze
+
+[PROJECT_CLOSURE.md](./PROJECT_CLOSURE.md) is the single-source closure report. Its latest matrix records Flutter core as PARTIAL, classifier as PARTIAL, CatVTON as BLOCKED, Supabase as BLOCKED, and the APK as PASS. The closure does not promote historical browser QA or notebook state into fresh evidence.

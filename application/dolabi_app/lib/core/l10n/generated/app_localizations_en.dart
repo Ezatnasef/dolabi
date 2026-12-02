@@ -364,11 +364,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get classifierUnavailable =>
-      'Photo saved on this device. Automatic tagging is not connected yet; please review and enter the details yourself.';
+      'Photo saved on this device. Dolabi couldn\'t suggest reliable tags; choose the category and details yourself.';
 
   @override
   String get classifierLowConfidence =>
-      'The suggested tags may not be accurate. Please review them before saving.';
+      'The suggested tags may not be accurate. Choose the correct category and review them before saving.';
 
   @override
   String get classifierTagsApplied =>

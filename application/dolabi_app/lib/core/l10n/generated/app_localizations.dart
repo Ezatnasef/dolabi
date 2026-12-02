@@ -803,13 +803,13 @@ abstract class AppLocalizations {
   /// No description provided for @classifierUnavailable.
   ///
   /// In en, this message translates to:
-  /// **'Photo saved on this device. Automatic tagging is not connected yet; please review and enter the details yourself.'**
+  /// **'Photo saved on this device. Dolabi couldn\'t suggest reliable tags; choose the category and details yourself.'**
   String get classifierUnavailable;
 
   /// No description provided for @classifierLowConfidence.
   ///
   /// In en, this message translates to:
-  /// **'The suggested tags may not be accurate. Please review them before saving.'**
+  /// **'The suggested tags may not be accurate. Choose the correct category and review them before saving.'**
   String get classifierLowConfidence;
 
   /// No description provided for @classifierTagsApplied.

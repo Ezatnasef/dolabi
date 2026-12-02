@@ -363,11 +363,11 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get classifierUnavailable =>
-      'حُفظت الصورة على جهازك. الإضافة التلقائية للوسوم غير متاحة بعد؛ راجع التفاصيل وأدخلها بنفسك.';
+      'حُفظت الصورة على جهازك. لم يتمكن دولابي من اقتراح وسوم موثوقة؛ اختر الفئة والتفاصيل بنفسك.';
 
   @override
   String get classifierLowConfidence =>
-      'التصنيف غير واثق من هذه القطعة. راجع الوسوم المقترحة وصححها قبل الحفظ.';
+      'قد لا تكون الوسوم المقترحة دقيقة. اختر الفئة الصحيحة وراجعها قبل الحفظ.';
 
   @override
   String get classifierTagsApplied =>

@@ -49,3 +49,33 @@ Screenshots captured from the actual emulator:
 ## Build notes
 
 The Android build succeeded with forward-compatibility warnings for the current Gradle, AGP, and Kotlin versions and an SDK XML tooling-version warning. No build error was reported.
+
+## Continuation verification
+
+| Check | Status | Result |
+|---|---|---|
+| Current Flutter analysis | PASS | Final run after localization generation: no issues found; 209.8 seconds. |
+| Current full Flutter suite | PASS | 170 passed, 1 skipped. |
+| New classifier postprocessor tests | PASS | 4 passed, covering Bottoms/Dresses ambiguity, clear Dresses, unrelated labels, invalid output shape, and non-finite output. |
+| CatVTON worker suite | PASS | 27 passed in 4.66 seconds; only the existing `pytest-asyncio` fixture-loop-scope deprecation warning was emitted. |
+| Android debug APK rebuild | PASS | `flutter build apk --debug --no-pub` succeeded. APK size: 575,929,768 bytes; SHA-256: `C511134C26692307925F8423BFAC9EFEF3212695BDCBBF790AAD2DF9BC123BEC`. |
+| Android emulator relaunch after rebuild | BLOCKED | `Dolabi_Demo_Clean_37` booted, but `pm path com.dolabi.app` returned `Can't find service: package`; this build was not installed/launched. |
+| User-supplied trousers diagnostics | PASS — inference executed | Current model returned Accessories as argmax (0.430294 and 0.409727); both are below the 0.65 auto-tag threshold. It did not return Dresses as argmax. See the classifier error analysis. |
+| Six-category independent regression dataset | NOT TESTED | The validation images and per-image manifest are absent; stored validation metrics are reported as historical data only. |
+| CatVTON hosted API and fresh inference | BLOCKED / NOT TESTED | No approved compatible private host or generated output was available. |
+| Save/reopen proof from fresh CatVTON output | NOT TESTED | No fresh generated output was available. |
+| Android emulator/browser/offline/Arabic-light-dark regression in this continuation | NOT TESTED | Historical checks are not represented as a rerun after these changes. |
+
+The selected Dresses value visible in the user's UI screenshot is not reproduced by the current model outputs for the corresponding supplied diagnostic crops. The current item editor already prevents automatic application below confidence 0.65 and provides a manual category dropdown; the Arabic and English guidance now explicitly directs users to choose/correct the category. A confirmed model-level correction requires source training data and a properly separated evaluation set.
+
+## Closure update
+
+The single-source closure report is [PROJECT_CLOSURE.md](./PROJECT_CLOSURE.md).
+
+Flutter local closure:
+
+- Live Chrome reached the Dolabi auth route and rendered the app; it is evidence of startup/UI rendering, not CRUD completion.
+- 24 focused VS Code tests covering wardrobe, classifier, laundry, recommendations, profile, and auth passed.
+- Historical real-browser QA remains evidence for local/demo wardrobe flows, but that test run did not include the latest continuation model change.
+
+CatVTON and Supabase remain externally blocked. No old image or notebook editor state was promoted to inference proof.

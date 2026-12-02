@@ -53,3 +53,23 @@ Current blocker verification: the authenticated account sees only `Dolabi Projec
 The current integration is a manual Kaggle workflow. Use the pinned revisions in the Kaggle notebook, inspect the mask before inference, and do not treat historical/illustrative images as fresh inference evidence. The test image inputs are local and excluded from Git.
 
 Current blocker verification: Kaggle started a Tesla T4 session and created synthetic 768x1024 Kaggle inputs, but no fresh `catvton_result.png` or `REAL CATVTON INFERENCE PASS` was produced. The session still requires successful dependency/model completion or a user-visible restart/authentication step before an inference can be validated.
+
+## Classifier regression check
+
+Run the focused safety tests and full app suite from `application/dolabi_app`:
+
+```powershell
+flutter test --no-pub test/unit/clothing_classifier_postprocessor_test.dart
+flutter test --no-pub
+flutter analyze --no-pub
+```
+
+The focused tests verify abstention for close Bottoms/Dresses outputs and preserve a clear category output. The user's trousers photos are private local diagnostics and are not checked into Git. Current direct production-model inference on those diagnostics did not produce Dresses as argmax; both top scores were Accessories below the existing `0.65` auto-tag threshold. The validation data and original training preprocessing are not available in this workspace, so do not claim a new accuracy result or retraining improvement.
+
+## Free API and offline limitation
+
+No public hosted inference endpoint is configured. The current Kaggle workflow requires a network connection and user action. A previously saved result can be reopened locally, but new CatVTON inference does not run on the phone. This PC's Quadro M1200 is below the CatVTON worker's Tesla T4 requirement. See [DOLABI_FREE_VIRTUAL_TRYON_API.md](./DOLABI_FREE_VIRTUAL_TRYON_API.md) for the free-host review and current blockers.
+
+## Project closure
+
+Use [PROJECT_CLOSURE.md](./PROJECT_CLOSURE.md) as the single source of truth for final status. The closure distinguishes source implementation, automated tests, live runtime behavior, and external integration verification.

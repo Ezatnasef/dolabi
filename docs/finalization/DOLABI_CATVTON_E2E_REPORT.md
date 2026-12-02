@@ -35,3 +35,15 @@ The integration remains a user-initiated Kaggle workflow. The notebook uses the 
 ## Evidence limitations
 
 No historical output, simulated metrics, or old screenshot is treated as a fresh inference result. A new Kaggle run, runtime logs, result image review, and app save/reopen verification are required before marking the CatVTON E2E as `PASS`.
+
+## Continuation status
+
+The user reports that their Kaggle notebook is working. This is recorded as user-provided context, not as fresh inference evidence from this execution: no output file, inference log, image hash, or import/save/reopen proof was available here. The screenshot of the notebook editor alone cannot establish that an output was generated.
+
+The free-hosting feasibility review found that Hugging Face ZeroGPU has a free 5-minute daily quota but is Gradio-only, uses RTX PRO 6000 Blackwell hardware, and requires a verified account older than 30 days to host a free Space. The current worker explicitly gates on Tesla T4 compute capability `(7, 5)`. No compatible CatVTON deployment or private authenticated Flutter endpoint was verified; no Space was deployed.
+
+Current PC hardware was checked: NVIDIA Quadro M1200, compute capability `5.0`, 4 GiB. It does not satisfy the current worker's T4 requirement. The Kaggle handoff remains the only available free workflow in this repository; it is manual and network-dependent, not a Dolabi API or mobile-offline inference.
+
+## Closure verdict
+
+**BLOCKED.** The Kaggle page showed compatible T4 and CatVTON pipeline evidence, but it did not provide a downloadable/verifiable fresh `catvton_result.png` or actual execution-report SHA-256 in this closure evidence. It was therefore not imported into Dolabi or used to prove save/reopen behavior.
