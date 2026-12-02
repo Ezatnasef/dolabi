@@ -15,13 +15,14 @@ The active Flutter application is `application/dolabi_app`. The historical backu
 | Workspace Problems panel | PASS | No current workspace diagnostics were reported. |
 | Flutter dependency resolution | PASS | `flutter pub get`. |
 | Flutter analysis | PASS | `flutter analyze`: no issues found. |
-| Flutter tests | PASS | 163 passed, 1 skipped. |
+| Flutter tests | PASS | Serial run: 164 passed, 1 skipped. |
 | Python CatVTON worker tests | PASS | 27 passed. The previous five collection/runtime failures were all due to a test fixture pointing at a nonexistent notebook path; the test now targets the app's actual CatVTON notebook. |
 | Debug APK build | PASS | `flutter build apk --debug` completed successfully. |
-| Web build | PASS | `flutter build web` completed successfully. The Wasm dry run reports that `tflite_flutter` depends on `dart:ffi`; the standard web build still completed. |
+| Web build | PASS | `flutter build web` completed; rerun with `--no-wasm-dry-run` completed without the SDK dry-run crash. |
+| Web browser runtime | PASS | Chrome real-browser desktop/mobile smoke test passed for auth guest entry, onboarding, profile setup, image selection, manual tagging, save, search, favorite, details, edit, and category filtering. Reload produced no console, page, or failed-request errors. |
 | Emulator installation and launch | PASS | A dedicated API 37 AVD launched the app to Sign in and guest Home; primary Pixel AVD was not used. |
-| Live database and account tests | BLOCKED | No staging project credentials are configured, and no working local Supabase/Docker toolchain is available. |
-| CatVTON fresh inference | NOT TESTED | No new Kaggle/GPU inference was performed. |
+| Live database and account tests | BLOCKED | No staging project credentials are configured, project creation returned `Forbidden`, and no working local Supabase/Docker toolchain is available. |
+| CatVTON fresh inference | IN PROGRESS | Kaggle session started a T4 session, and the notebook showed CPU/PyTorch/CUDA and free-VRAM preflight PASS. Final output requires a fresh run result to complete. |
 
 ## APK artifact
 

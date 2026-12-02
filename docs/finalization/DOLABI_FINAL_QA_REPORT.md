@@ -10,7 +10,7 @@ Date: 2026-12-02
 | `flutter analyze` | PASS | No issues found in `application/dolabi_app`. |
 | Workspace Problems panel | PASS | No current diagnostics returned. |
 | Direct analysis of CatVTON try-on service | PASS | Previously reported missing URI/type errors are resolved. |
-| `flutter test` | PASS | 163 passed, 1 skipped. |
+| `flutter test` | PASS | Serial run: 164 passed, 1 skipped. |
 | CatVTON Python worker tests | PASS | 27 passed. |
 | `flutter build apk --debug` | PASS | APK created; SHA-256 is in the execution report. |
 | `flutter build web` | PASS | Build completed; Wasm compatibility warnings remain for the third-party TFLite FFI dependency. |
@@ -29,7 +29,7 @@ Date: 2026-12-02
 | Arabic/English, RTL/LTR, light/dark on device | NOT TESTED | Device UI opened, but language, direction, and theme variants were not switched and checked. |
 | CatVTON inference and result save/reopen | NOT TESTED | The Try-On information screen opened; no model inference or result persistence was attempted. |
 | Two-account isolation / live RLS | NOT TESTED | No database environment was available. |
-| Web browser runtime | NOT TESTED | A web build succeeded; no browser session or web-flow test was run. |
+| Web browser runtime | PASS | Real browser at 390x844 and 1440x900; guest setup, image upload, manual tagging fallback, save, closet search/filter/favorite/detail/edit were exercised. Reload had no console/page/failed-network errors. |
 
 ## Emulator evidence
 

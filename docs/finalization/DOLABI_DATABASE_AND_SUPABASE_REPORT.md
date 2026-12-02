@@ -6,8 +6,8 @@ Date: 2026-12-02
 
 | Check | Status | Result |
 |---|---|---|
-| Supabase staging configuration | BLOCKED | `supabase.env.example.json` contains placeholder values only. |
-| Local Supabase stack | BLOCKED | Supabase CLI and Docker are not available. |
+| Supabase staging configuration | BLOCKED | `supabase.env.example.json` contains placeholder values only; no staging values were available. |
+| Local Supabase stack | BLOCKED | Docker is not installed and no usable local Supabase stack is available. Supabase project creation returned `Forbidden`. |
 | Migration files reviewed | PASS | Four SQL migration files were inspected statically. |
 | Migration execution | NOT TESTED | No database instance was available. |
 | Authentication with two test users | NOT TESTED | No accounts were created; credentials and staging environment were unavailable. |

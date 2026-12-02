@@ -19,7 +19,7 @@ The debug APK is written to:
 build/app/outputs/flutter-apk/app-debug.apk
 ```
 
-The web build completes, but its Wasm dry run warns that the TFLite FFI dependency is not WebAssembly-compatible. This does not prevent the standard web build; browser runtime behavior was not verified.
+The web build completes. The SDK Wasm dry run can crash internally, so final validation should use `flutter build web --no-wasm-dry-run`. The real browser fallback intentionally reports that automatic tagging is unavailable and requires manual review; it must never fake TFLite predictions.
 
 Without Supabase compile-time values, the app uses its local/demo data path. To configure a separate test backend, provide only a staging URL and publishable/anon key at launch:
 

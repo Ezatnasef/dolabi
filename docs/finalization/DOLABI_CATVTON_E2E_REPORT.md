@@ -9,7 +9,7 @@ Date: 2026-12-02
 | CatVTON source revision recorded | PASS | `24a6952918a8c6168b89ae32ad61e7e447e3987b`. |
 | CatVTON weights revision recorded | PASS | `2969fcf85fe62f2036605716f0b56f0b81d01d79`, subfolder `mix-48k-1024/attention`. |
 | Approved VAE revision recorded | PASS | `31f26fdeee1355a5c34592e401dd41e45d25a493`. |
-| Fresh inference in this execution | NOT TESTED | No Kaggle session/GPU inference was run. |
+| Fresh inference in this execution | IN PROGRESS | Kaggle notebook opened and started a T4 session; environment showed Python 3.13.16, PyTorch 2.11.0+cu130, T4 14.56 GiB VRAM, NumPy 2.1.3, and FP16 preflight PASS. Final result cells are being completed in the active session. |
 | Result image visually verified | NOT TESTED | No new result was produced. |
 | Try-On UI launch on Android | PASS | The information screen opened on API 37 and states that Kaggle processing happens outside Dolabi. |
 | Flutter submit/receive/save/reopen flow | NOT TESTED | No person/garment input was submitted, no CatVTON request or result was produced, and no save/reopen was performed. |

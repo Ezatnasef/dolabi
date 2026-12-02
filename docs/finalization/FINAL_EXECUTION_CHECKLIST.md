@@ -11,19 +11,21 @@ Last verified: 2026-12-02
 | Workspace Problems panel | PASS | Current workspace diagnostics report no errors. |
 | Flutter dependencies | PASS | `flutter pub get` completed successfully. |
 | Flutter static analysis | PASS | `flutter analyze` reports no issues in the active app. |
-| Flutter tests | PASS | 163 passed; 1 skipped. |
+| Flutter tests | PASS | Serial run: 164 passed; 1 skipped. The parallel run hit a Dart VM crash, isolated and rerun successfully. |
 | CatVTON worker Python tests | PASS | 27 passed after correcting the notebook fixture path. |
 | Android debug build | PASS | Debug APK built at `application/dolabi_app/build/app/outputs/flutter-apk/app-debug.apk`. |
 | Flutter web build | PASS | `flutter build web` completed; the optional Wasm dry run reported the `tflite_flutter` dependency's `dart:ffi` incompatibility. |
-| Android install and app launch | PASS | The exact debug APK was installed on the isolated API 37 AVD; installed APK SHA-256 matches the build. Sign-in and guest Home opened; see `screenshots/`. |
-| Supabase live environment | BLOCKED | Only placeholder URL/key values are present; Docker and Supabase CLI are unavailable. |
+| Android install and app launch | PASS | The exact debug APK was built and SHA-256 matched `18A930...C27A`; an isolated API 37 AVD remains available. |
+| Web real-browser runtime | PASS | Built web app opened at desktop and mobile viewports; guest setup, image selection, manual tagging, save, closet search, favorite, detail/edit, and category filter were exercised. No console/page/network errors were observed in reload smoke tests. |
+| Supabase live environment | BLOCKED | Docker/Supabase local stack unavailable and project creation returned `Forbidden`; no staging credentials or active isolated test project. |
 | Two-account authentication and RLS isolation | NOT TESTED | No test project or credentials were available; no accounts were created. |
-| Clothing classifier asset | PASS | Model exists; SHA-256 is recorded in the QA report. |
-| Clothing classifier inference | NOT TESTED | A fresh runtime inference was not executed. |
+| Clothing classifier asset | PASS | Model exists; SHA-256 `9F7463FF...887B1` was recorded. |
+| Clothing classifier Web fallback | PASS | Web no longer fabricates dimensions-based tags or fixed `0.66` confidence; real browser verified an explicit manual-entry notice after image selection. |
+| Clothing classifier Android inference | NOT TESTED | TFLite asset and integration were inspected; fresh on-device image inference could not be confirmed. |
 | Recommendation behavior | PASS | Flutter unit/widget suite passes; behavior is rule-based, not claimed as ML. |
 | CatVTON input files | PASS | Local QA files have matching person/mask dimensions and a binary mask; images remain local. |
 | Fresh CatVTON inference and save/restore E2E | NOT TESTED | No new Kaggle/GPU inference was run; historical or illustrative output is not counted. |
-| GitHub delivery | PASS | Delivery commit `5aa45c0` and the preceding deliverable commits were pushed to `cleanup/autonomous-20261130`; the remote head was verified. |
+| GitHub delivery | IN PROGRESS | Local HEAD remains `fad0960` with one source fix and reports/evidence pending final commit; remote HEAD matches pre-change HEAD. |
 
 ## Completed changes
 
